@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Tom the Barber · Barber in Affton, St. Louis</title>
+<meta name="description" content="Tom the Barber, 9441 Pancho Dr, St. Louis, MO 63123. Men&#x27;s haircuts. Call (314) 631-6755.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#1B5645">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&amp;family=DM+Sans:wght@400;500&amp;display=swap">
+<!--
+DESIGN (Designer, 2026-11-29). Self-contained. Layout: "tile wall" hero (white subway tile in CSS grout lines) + two big hours numbers + quote pair. Level: light.
+Idea: "The clean white-tile shop." Both real quotes praise how clean the shop is, so the page is the cleanest one in the batch: white tile, one mint color, lots of air.
+Type: DM Serif Display + DM Sans (not used in the earlier 11). Palette: tile white, jadeite mint, deep green, ink.
+FACTS (prospects.csv, 2026-11-23): Affton; 9441 Pancho Dr, St. Louis, MO 63123; (314) 631-6755; Google 4.7 / 37; Tue-Fri 9-6, Sat 9-1, Sun-Mon closed; men's haircuts.
+REVIEWS: two BusinessYab quotes, word for word.
+Not used: "affordable pricing" as our own claim (left to the quotes), the "Wayne's Barber Shop" Google entry at the same address and phone.
+-->
+<style>
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{margin:0;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+img,svg,iframe{display:block;max-width:100%}
+svg[hidden]{display:none}
+a{color:inherit}
+table{border-collapse:collapse}
+h1,h2,h3,p,blockquote,figure,ul,ol{margin:0}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.skip{position:absolute;left:12px;top:-80px;padding:10px 14px;border-radius:8px;z-index:9;background:#111;color:#fff;text-decoration:none}
+.skip:focus{top:12px}
+.ribbon{font:13px/1.4 system-ui,-apple-system,"Segoe UI",sans-serif;text-align:center;padding:8px 16px}
+.map{position:relative;overflow:hidden}
+.map iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.map__fallback{position:absolute;inset:0;display:grid;place-items:center;text-align:center;padding:24px}
+.ico{width:20px;height:20px;flex:none}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important;scroll-behavior:auto!important}}
+
+:root{--tile:#FCFCFA;--grout:#E6E8E4;--mint:#DCEFE5;--mint2:#C6E5D5;--green:#1B5645;--ink:#161A19;--mute:#505755;
+--d:"DM Serif Display",Georgia,serif;--t:"DM Sans",system-ui,sans-serif}
+body{background:var(--tile);color:var(--ink);font:400 17px/1.65 var(--t)}
+.ribbon{background:var(--mint);color:#22332D}
+.wrap{max-width:1200px;margin:0 auto;padding:0 clamp(20px,4.5vw,64px)}
+.wall{background:var(--tile) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120'%3E%3Cpath d='M0 1H120M0 61H120M1 0V60M61 60V120' stroke='%23E3E6E1' stroke-width='2' fill='none'/%3E%3C/svg%3E") 0 0/120px 120px;padding:clamp(48px,8vw,128px) 0;border-bottom:10px solid var(--mint2)}
+.slab{background:var(--tile);max-width:760px;padding:clamp(28px,4vw,56px);box-shadow:0 0 0 2px var(--grout)}
+.k{font:500 13px/1.2 var(--t);letter-spacing:.18em;text-transform:uppercase;color:var(--green)}
+h1{font:400 clamp(64px,9vw,136px)/.9 var(--d);letter-spacing:-.015em;margin:14px 0 18px}
+.lede{font-size:clamp(18px,1.5vw,21px);color:var(--mute);max-width:34ch;margin-bottom:26px}
+.status{display:inline-flex;align-items:center;gap:10px;font-weight:500;margin-bottom:20px}
+.status::before{content:"";width:10px;height:10px;border-radius:50%;background:#9AA19E}
+.status.is-open::before{background:#1F8A4C}
+.ctas{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:54px;padding:0 24px;border-radius:6px;font:500 17px/1 var(--t);text-decoration:none}
+.btn--p{background:var(--green);color:#fff}.btn--p:hover{background:#13463A}
+.btn--s{border:1.5px solid var(--green);color:var(--green)}.btn--s:hover{background:var(--mint)}
+.clean{padding:clamp(64px,9vw,136px) 0}
+.clean__grid{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,.7fr);gap:clamp(32px,6vw,96px);align-items:start}
+.clean blockquote p{font:400 clamp(34px,4.4vw,64px)/1.08 var(--d);margin-top:16px}
+.clean blockquote p::before{content:"\201C"}.clean blockquote p::after{content:"\201D"}
+cite{display:block;margin-top:16px;font:500 12px/1.3 var(--t);letter-spacing:.16em;text-transform:uppercase;font-style:normal;color:var(--mute)}
+.clean aside{border-top:2px solid var(--ink);padding-top:22px}
+.clean aside p{font-size:19px;line-height:1.55}
+.clean aside blockquote p::before{content:"\201C"}.clean aside blockquote p::after{content:"\201D"}
+.rate{margin-top:36px;color:var(--mute);font-size:15px}
+.rate b{display:block;font:400 72px/1 var(--d);color:var(--ink)}
+.hrs{background:var(--mint);padding:clamp(56px,7vw,104px) 0}
+.hrs__grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,4vw,56px);margin-top:28px}
+.day{border-top:2px solid var(--green);padding-top:16px}
+.day b{display:block;font:500 13px/1.2 var(--t);letter-spacing:.16em;text-transform:uppercase;color:var(--green)}
+.day span{display:block;font:400 clamp(44px,5vw,76px)/1 var(--d);margin-top:10px;font-variant-numeric:tabular-nums}
+.day.off span{color:#3F5A51}
+h2.h{font:400 clamp(40px,4.4vw,64px)/1 var(--d);margin-top:12px}
+table.hours{width:100%;max-width:560px;margin-top:40px}
+.hours th,.hours td{text-align:left;padding:11px 0;border-bottom:1px solid var(--mint2);font-weight:500}
+.hours td{text-align:right;font-weight:400;font-variant-numeric:tabular-nums}
+.hours tr.off{color:#44514C}
+.hours tr.is-today th::before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--green);margin:0 10px 2px 0}
+.visit{padding:clamp(64px,8vw,120px) 0}
+.visit .wrap{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(32px,5vw,80px);align-items:center}
+.addr{font:400 clamp(40px,4.2vw,60px)/1 var(--d);margin:12px 0 6px}
+.visit p{color:var(--mute)}
+.map{min-height:400px;border:12px solid var(--tile);box-shadow:0 0 0 2px var(--grout);background:#e9ece8}
+.map iframe{filter:grayscale(1) contrast(1.02)}
+footer{background:var(--green);color:#E4F1EA;padding:56px 0 44px}
+.fname{font:400 clamp(40px,6vw,84px)/.95 var(--d);color:#fff;margin-bottom:24px}
+.fgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;padding:22px 0;border-top:1px solid #3E7666;border-bottom:1px solid #3E7666;font-size:16px}
+.fgrid b{display:block;font:500 11px/1 var(--t);letter-spacing:.18em;text-transform:uppercase;color:var(--mint2);margin-bottom:8px}
+.legal{margin-top:22px;font-size:14px;max-width:80ch;color:#CFE3D9}
+:focus-visible{outline:3px solid var(--green);outline-offset:3px}
+footer :focus-visible{outline-color:#fff}
+@media (max-width:900px){.clean__grid,.visit .wrap{grid-template-columns:minmax(0,1fr)}.fgrid{grid-template-columns:1fr}}
+@media (max-width:560px){.wall{background-size:80px 80px}.slab{padding:24px}h1{font-size:clamp(54px,17vw,84px)}.btn{width:100%}.hrs__grid{grid-template-columns:1fr 1fr}.day:last-child{grid-column:1/-1}.map{min-height:300px}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="ribbon"><b>Preview mockup</b> prepared for Tom the Barber · not published by the business</div>
+<svg xmlns="http://www.w3.org/2000/svg" hidden>
+ <symbol id="i-phone" viewBox="0 0 24 24"><path fill="currentColor" d="M5 3h3.5l1.7 4.4-2.3 1.4a11 11 0 0 0 6.3 6.3l1.4-2.3L20 14.5V18a2 2 0 0 1-2 2A15 15 0 0 1 3 5a2 2 0 0 1 2-2z"/></symbol>
+ <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+ <symbol id="i-ne" viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+ <symbol id="i-text" viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/></symbol>
+</svg>
+<main id="main">
+<header class="wall" aria-labelledby="biz"><div class="wrap"><div class="slab">
+ <p class="k">Barber · Pancho Dr · Affton</p>
+ <h1 id="biz">Tom the Barber</h1>
+ <p class="lede">Men&#x2019;s haircuts in a clean shop on Pancho Drive.</p>
+ <p class="status" data-status>Tue–Fri 9–6 · Sat 9–1</p>
+ <div class="ctas"><a class="btn btn--p" href="tel:+13146316755"><svg class="ico" aria-hidden="true"><use href="#i-phone"/></svg>Call (314) 631-6755</a><a class="btn btn--s" href="https://www.google.com/maps/dir/?api=1&amp;destination=Tom+the+Barber%2C+9441+Pancho+Dr%2C+St.+Louis%2C+MO+63123" target="_blank" rel="noopener">Directions<svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></a></div>
+</div></div></header>
+<section class="clean" aria-labelledby="q-h"><div class="wrap clean__grid">
+ <div><h2 class="k" id="q-h">From the reviews</h2><blockquote><p>Cleanest shop I have ever been in. Great hair cut. Fair price.</p><cite>BusinessYab review · September 2019</cite></blockquote></div>
+ <aside><blockquote><p>I have gotten my haircut from Tom for the last 20 years. He provides a professional hair cut at a very reasonable price. The shop is clean and convenient.</p><cite>BusinessYab review · March 2020</cite></blockquote><p class="rate"><b>4.7</b>out of 5 on Google</p></aside>
+</div></section>
+<section class="hrs" aria-labelledby="h-h"><div class="wrap">
+ <p class="k">Hours</p><h2 class="h" id="h-h">Five days a week</h2>
+ <div class="hrs__grid" aria-hidden="true"><div class="day"><b>Tue – Fri</b><span>9 – 6</span></div><div class="day"><b>Saturday</b><span>9 – 1</span></div><div class="day off"><b>Sun · Mon</b><span>Closed</span></div></div>
+ <table class="hours" data-hours data-tz="America/Chicago"><caption class="sr-only">Opening hours</caption><tbody><tr data-d="1" class="off"><th scope="row">Monday</th><td>Closed</td></tr><tr data-d="2" data-o="09:00" data-c="18:00"><th scope="row">Tuesday</th><td>9 AM – 6 PM</td></tr><tr data-d="3" data-o="09:00" data-c="18:00"><th scope="row">Wednesday</th><td>9 AM – 6 PM</td></tr><tr data-d="4" data-o="09:00" data-c="18:00"><th scope="row">Thursday</th><td>9 AM – 6 PM</td></tr><tr data-d="5" data-o="09:00" data-c="18:00"><th scope="row">Friday</th><td>9 AM – 6 PM</td></tr><tr data-d="6" data-o="09:00" data-c="13:00"><th scope="row">Saturday</th><td>9 AM – 1 PM</td></tr><tr data-d="0" class="off"><th scope="row">Sunday</th><td>Closed</td></tr></tbody></table>
+ <p style="margin-top:14px;font-size:15px;color:#3F4A46">Hours from the public Google listing. Holiday hours may differ.</p>
+</div></section>
+<section class="visit" aria-labelledby="v-h"><div class="wrap">
+ <div><p class="k">Find the shop</p><h2 class="sr-only" id="v-h">Address</h2><p class="addr">9441 Pancho Dr</p><p>St. Louis, MO 63123 · Affton</p><div class="ctas" style="margin-top:22px"><a class="btn btn--p" href="https://www.google.com/maps/dir/?api=1&amp;destination=Tom+the+Barber%2C+9441+Pancho+Dr%2C+St.+Louis%2C+MO+63123" target="_blank" rel="noopener">Get directions<svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></a></div></div>
+ <div class="map"><div class="map__fallback"><a href="https://www.google.com/maps/search/?api=1&amp;query=Tom+the+Barber%2C+9441+Pancho+Dr%2C+St.+Louis%2C+MO+63123" target="_blank" rel="noopener">Open the map in Google Maps</a></div><iframe title="Map showing Tom the Barber at 9441 Pancho Dr, St. Louis, MO 63123" src="https://www.google.com/maps?q=Tom+the+Barber%2C+9441+Pancho+Dr%2C+St.+Louis%2C+MO+63123&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe></div>
+</div></section>
+</main>
+<footer><div class="wrap">
+ <p class="fname">Tom the Barber</p>
+ <div class="fgrid"><div><b>Address</b>9441 Pancho Dr<br>St. Louis, MO 63123</div><div><b>Phone</b><a href="tel:+13146316755">(314) 631-6755</a></div><div><b>Hours</b>Tue–Fri 9 AM–6 PM · Sat 9 AM–1 PM<br>Sun–Mon closed</div></div>
+ <p class="legal">Preview mockup prepared for Tom the Barber. Not affiliated with or published by the business. Details come from its public Google listing; quotes come from public BusinessYab reviews. No photos are used.</p>
+</div></footer>
+<script>
+/* Open-now badge, shop time (America/Chicago). ?now=D-HH:MM (D: 0=Sun) overrides, for screenshots only. */
+(function () {
+  var t = document.querySelector('[data-hours]');
+  if (!t || !window.Intl) return;
+  var tz = t.getAttribute('data-tz') || 'America/Chicago', H = {}, d, m, i;
+  var D = ['Sun','Mon','Tue','Wed','Thu','Fri','Sat'];
+  [].forEach.call(t.querySelectorAll('tr[data-d]'), function (r) { H[r.getAttribute('data-d')] = { o: r.getAttribute('data-o'), c: r.getAttribute('data-c') }; });
+  function mins(s) { var a = s.split(':'); return +a[0] * 60 + +a[1]; }
+  function fmt(s) { var a = s.split(':'), h = +a[0], ap = h >= 12 ? 'PM' : 'AM'; h = h % 12 || 12; return h + (a[1] !== '00' ? ':' + a[1] : '') + ' ' + ap; }
+  var q = location.search.match(/[?&]now=(\d)-(\d\d):(\d\d)/);
+  if (q) { d = +q[1]; m = +q[2] * 60 + +q[3]; }
+  else {
+    var p = {};
+    new Intl.DateTimeFormat('en-US', { timeZone: tz, weekday: 'short', hour: '2-digit', minute: '2-digit', hourCycle: 'h23' })
+      .formatToParts(new Date()).forEach(function (x) { p[x.type] = x.value; });
+    d = D.indexOf(p.weekday); m = (+p.hour % 24) * 60 + +p.minute;
+  }
+  if (d < 0) return;
+  var h = H[d], open = !!(h && h.o && m >= mins(h.o) && m < mins(h.c)), txt = '';
+  [].forEach.call(document.querySelectorAll('[data-hours] tr[data-d="' + d + '"], [data-day="' + d + '"]'), function (r) { r.classList.add('is-today'); });
+  if (open) txt = 'Open now · until ' + fmt(h.c);
+  else for (i = 0; i < 8; i++) {
+    var n = H[(d + i) % 7];
+    if (n && n.o && (i > 0 || m < mins(n.o))) { txt = 'Closed now · opens ' + (i === 0 ? 'today' : i === 1 ? 'tomorrow' : D[(d + i) % 7]) + ' ' + fmt(n.o); break; }
+  }
+  if (!txt) return;
+  document.documentElement.classList.add(open ? 'shop-open' : 'shop-closed');
+  [].forEach.call(document.querySelectorAll('[data-status]'), function (el) { el.textContent = txt; el.classList.add(open ? 'is-open' : 'is-closed'); });
+})();
+</script>
+</body>
+</html>
