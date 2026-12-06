@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Rob&#x27;s Auto Repair · Auto repair in Ellisville, MO</title>
+<meta name="description" content="Rob&#x27;s Auto Repair, 7 Quail Dr, Ellisville, MO 63021. Auto repair. Call (636) 256-4443.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#1E3A2C">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&amp;family=Source+Serif+4:opsz,wght@8..60,400;8..60,700&amp;display=swap">
+<!--
+DESIGN (Designer, 2026-11-29). Self-contained. Layout: "word of mouth" quote-stack hero + big-number band + plain rows (L3/L13 hybrid). Level: medium.
+Idea: "Three neighbors, one word: go-to." Two of the three real quotes call Rob's their go-to; the page highlights those words inside the verbatim quotes.
+Type: Oswald + Source Serif 4. Palette: workshop green, paper, rust.
+FACTS (prospects.csv, 2026-11-23): Ellisville (Ballwin area); 7 Quail Dr, Ellisville, MO 63021; (636) 256-4443; Google 4.9 / 111; Mon-Thu 8-5, Fri 8-4, Sat-Sun closed.
+SERVICES: as listed in the CSV, labelled as coming from Nextdoor and Loc8NearMe review summaries.
+REVIEWS: three quotes, word for word, with the CSV's attributions.
+Not used: the 2024 Nextdoor complaint (notes), any email/booking (none exists).
+-->
+<style>
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{margin:0;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+img,svg,iframe{display:block;max-width:100%}
+svg[hidden]{display:none}
+a{color:inherit}
+table{border-collapse:collapse}
+h1,h2,h3,p,blockquote,figure,ul,ol{margin:0}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.skip{position:absolute;left:12px;top:-80px;padding:10px 14px;border-radius:8px;z-index:9;background:#111;color:#fff;text-decoration:none}
+.skip:focus{top:12px}
+.ribbon{font:13px/1.4 system-ui,-apple-system,"Segoe UI",sans-serif;text-align:center;padding:8px 16px}
+.map{position:relative;overflow:hidden}
+.map iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.map__fallback{position:absolute;inset:0;display:grid;place-items:center;text-align:center;padding:24px}
+.ico{width:20px;height:20px;flex:none}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important;scroll-behavior:auto!important}}
+
+:root{--paper:#F4F1EA;--paper2:#EAE4D6;--green:#1E3A2C;--green2:#2C5240;--ink:#1A1F1B;--mute:#4D554F;--rust:#A8360A;--hl:#F2C46B;
+--d:"Oswald",Impact,sans-serif;--t:"Source Serif 4",Georgia,serif}
+body{background:var(--paper);color:var(--ink);font:400 18px/1.55 var(--t)}
+.ribbon{background:var(--ink);color:#E6E2D8}.ribbon b{color:#fff}
+.wrap{max-width:1280px;margin:0 auto;padding:0 clamp(18px,4vw,56px)}
+.top{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:18px 0;border-bottom:2px solid var(--ink);font:500 15px/1 var(--d);letter-spacing:.12em;text-transform:uppercase}
+.top a{text-decoration:none;font-variant-numeric:tabular-nums;padding:12px 0}
+.top a:hover{color:var(--rust)}
+.hero{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(32px,5vw,80px);padding:clamp(40px,6vw,88px) 0 clamp(48px,6vw,96px)}
+.k{font:500 14px/1.2 var(--d);letter-spacing:.16em;text-transform:uppercase;color:var(--rust)}
+h1{font:700 clamp(64px,9.6vw,148px)/.88 var(--d);text-transform:uppercase;letter-spacing:-.01em;margin:18px 0 26px;color:var(--green)}
+h1 span{display:block}
+.lede{font-size:clamp(19px,1.6vw,22px);max-width:30ch;color:var(--mute);margin-bottom:28px}
+.status{display:inline-flex;align-items:center;gap:10px;font:500 16px/1.2 var(--d);letter-spacing:.06em;text-transform:uppercase;margin-bottom:22px}
+.status::before{content:"";width:12px;height:12px;border-radius:50%;background:#8A918C}
+.status.is-open::before{background:#2F8F4E}
+.ctas{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:56px;padding:0 26px;font:600 18px/1 var(--d);letter-spacing:.06em;text-transform:uppercase;text-decoration:none;border:2px solid var(--green)}
+.btn--p{background:var(--green);color:#fff}.btn--p:hover{background:var(--green2)}
+.btn--s{color:var(--green)}.btn--s:hover{background:var(--paper2)}
+.word{border-left:2px solid var(--ink);padding-left:clamp(20px,3vw,40px);display:grid;gap:28px;align-content:start}
+.word h2{font:500 14px/1.2 var(--d);letter-spacing:.16em;text-transform:uppercase;color:var(--mute)}
+.word blockquote{font:400 clamp(19px,1.5vw,22px)/1.45 var(--t)}
+.word blockquote p::before{content:"\201C"}.word blockquote p::after{content:"\201D"}
+.word mark{background:linear-gradient(transparent 55%,var(--hl) 55%);color:inherit;font-weight:700}
+.word cite{display:block;margin-top:8px;font:500 13px/1.3 var(--d);letter-spacing:.12em;text-transform:uppercase;font-style:normal;color:var(--mute)}
+.band{background:var(--green);color:#F4F1EA;padding:clamp(40px,5vw,72px) 0}
+.band .wrap{display:flex;flex-wrap:wrap;align-items:flex-end;gap:clamp(24px,6vw,96px)}
+.num{font:700 clamp(96px,14vw,200px)/.8 var(--d);letter-spacing:-.02em}
+.num small{display:block;font:500 14px/1.3 var(--d);letter-spacing:.16em;text-transform:uppercase;margin-top:16px;color:#D3DDD6}
+.svc{padding-block:clamp(64px,8vw,120px);display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(32px,6vw,96px)}
+h2.h{font:700 clamp(40px,4.6vw,68px)/.95 var(--d);text-transform:uppercase;color:var(--green);margin:14px 0 18px}
+.note{color:var(--mute);font-size:16px;max-width:40ch}
+.rows{list-style:none;padding:0;border-top:2px solid var(--ink)}
+.rows li{display:flex;gap:20px;align-items:baseline;padding:20px 0;border-bottom:1px solid #C9C1AF;font:500 clamp(22px,2.2vw,30px)/1.15 var(--d);text-transform:uppercase;letter-spacing:.02em}
+.rows li span{font:500 14px/1 var(--d);color:var(--rust);letter-spacing:.1em;min-width:2.2em}
+.visit{background:var(--paper2);padding:clamp(64px,8vw,120px) 0}
+.visit .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,6vw,96px)}
+table.hours{width:100%;font-size:18px;margin-top:8px}
+.hours th,.hours td{text-align:left;padding:13px 0;border-bottom:1px solid #C9C1AF;font-weight:600}
+.hours td{text-align:right;font-weight:400;font-variant-numeric:tabular-nums}
+.hours tr.off{color:#5E655F}
+.hours tr.is-today th{color:var(--rust)}
+.hours tr.is-today{box-shadow:inset 4px 0 0 var(--rust)}
+.hours tr.is-today th{padding-left:14px}
+.addr{font:700 clamp(40px,4.4vw,64px)/.95 var(--d);text-transform:uppercase;color:var(--green);margin:14px 0 8px}
+.map{min-height:360px;margin-top:28px;border:2px solid var(--ink);background:#d9d3c4}
+.map iframe{filter:grayscale(.6) contrast(1.05)}
+footer{background:var(--ink);color:#E6E2D8;padding:56px 0 44px}
+.fname{font:700 clamp(40px,6vw,88px)/.9 var(--d);text-transform:uppercase;color:#fff;margin-bottom:26px}
+.fgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;padding:22px 0;border-top:1px solid #3F4741;border-bottom:1px solid #3F4741;font-size:16px}
+.fgrid b{display:block;font:500 12px/1 var(--d);letter-spacing:.16em;text-transform:uppercase;color:var(--hl);margin-bottom:8px}
+.legal{margin-top:22px;font-size:14px;max-width:80ch;color:#C9C6BD}
+:focus-visible{outline:3px solid var(--rust);outline-offset:3px}
+.band :focus-visible,footer :focus-visible{outline-color:var(--hl)}
+@media (max-width:900px){.hero,.svc,.visit .wrap{grid-template-columns:1fr}.word{border-left:0;border-top:2px solid var(--ink);padding:28px 0 0}.fgrid{grid-template-columns:1fr}}
+@media (max-width:520px){body{font-size:17px}.top{font-size:13px;letter-spacing:.08em}.btn{width:100%}h1{font-size:clamp(56px,19vw,92px)}.map{min-height:300px}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="ribbon"><b>Preview mockup</b> prepared for Rob&#x27;s Auto Repair · not published by the business</div>
+<svg xmlns="http://www.w3.org/2000/svg" hidden>
+ <symbol id="i-phone" viewBox="0 0 24 24"><path fill="currentColor" d="M5 3h3.5l1.7 4.4-2.3 1.4a11 11 0 0 0 6.3 6.3l1.4-2.3L20 14.5V18a2 2 0 0 1-2 2A15 15 0 0 1 3 5a2 2 0 0 1 2-2z"/></symbol>
+ <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+ <symbol id="i-ne" viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+ <symbol id="i-text" viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/></symbol>
+</svg>
+<main id="main">
+<div class="wrap">
+ <div class="top"><span>Auto repair · Ellisville, MO</span><a href="tel:+16362564443">(636) 256-4443</a></div>
+ <header class="hero" aria-labelledby="biz">
+  <div>
+   <p class="k">Auto repair · Ballwin area</p>
+   <h1 id="biz"><span>Rob&#x2019;s</span><span>Auto</span><span>Repair</span></h1>
+   <p class="lede">A small auto shop on Quail Drive in Ellisville, open weekdays.</p>
+   <p class="status" data-status>Mon–Thu 8–5 · Fri 8–4</p>
+   <div class="ctas"><a class="btn btn--p" href="tel:+16362564443"><svg class="ico" aria-hidden="true"><use href="#i-phone"/></svg>Call (636) 256-4443</a><a class="btn btn--s" href="https://www.google.com/maps/dir/?api=1&amp;destination=Rob%27s+Auto+Repair%2C+7+Quail+Dr%2C+Ellisville%2C+MO+63021" target="_blank" rel="noopener">Directions<svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></a></div>
+  </div>
+  <section class="word" aria-labelledby="word-h"><h2 id="word-h">What neighbors say</h2><blockquote><p>I find Rob&#x27;s Auto to be a high quality and fair priced shop. I switched to them probably 5 years ago and they are my <mark>go to</mark> shop for repairs</p><cite>Loc8NearMe review, July 2026</cite></blockquote><blockquote><p>Didn&#x27;t even know the place existed until recently. Seems to be a great small auto shop that does good work for good prices.</p><cite>Loc8NearMe review, June 2026</cite></blockquote><blockquote><p>Love Rob&#x27;s! He&#x27;s my <mark>go-to</mark> guy because I know I won&#x27;t get ripped off.</p><cite>B. B., Ballwin, on Nextdoor</cite></blockquote></section>
+ </header>
+</div>
+<section class="band" aria-label="Google rating"><div class="wrap"><p class="num">4.9<small>out of 5 on Google</small></p><p class="num">111<small>Google reviews</small></p></div></section>
+<section class="wrap svc" aria-labelledby="svc-h">
+ <div><p class="k">The work</p><h2 class="h" id="svc-h">Repairs and upkeep</h2><p class="note">The kinds of work customers mention, from Nextdoor and Loc8NearMe review summaries. Call the shop to ask about your car.</p></div>
+ <ul class="rows"><li><span>01</span>Auto repair and scheduled maintenance</li><li><span>02</span>Brake service</li><li><span>03</span>Body work</li><li><span>04</span>Timing belt / water pump</li></ul>
+</section>
+<section class="visit" aria-labelledby="hrs-h"><div class="wrap">
+ <div><p class="k">Hours</p><h2 class="h" id="hrs-h">Weekdays. Fridays till 4.</h2><table class="hours" data-hours data-tz="America/Chicago"><caption class="sr-only">Opening hours</caption><tbody><tr data-d="1" data-o="08:00" data-c="17:00"><th scope="row">Monday</th><td>8 AM – 5 PM</td></tr><tr data-d="2" data-o="08:00" data-c="17:00"><th scope="row">Tuesday</th><td>8 AM – 5 PM</td></tr><tr data-d="3" data-o="08:00" data-c="17:00"><th scope="row">Wednesday</th><td>8 AM – 5 PM</td></tr><tr data-d="4" data-o="08:00" data-c="17:00"><th scope="row">Thursday</th><td>8 AM – 5 PM</td></tr><tr data-d="5" data-o="08:00" data-c="16:00"><th scope="row">Friday</th><td>8 AM – 4 PM</td></tr><tr data-d="6" class="off"><th scope="row">Saturday</th><td>Closed</td></tr><tr data-d="0" class="off"><th scope="row">Sunday</th><td>Closed</td></tr></tbody></table><p class="note" style="margin-top:16px">Hours from the public Google listing. Holiday hours may differ.</p></div>
+ <div><p class="k">Find the shop</p><p class="addr">7 Quail Dr</p><p>Ellisville, MO 63021</p><div class="ctas" style="margin-top:20px"><a class="btn btn--p" href="https://www.google.com/maps/dir/?api=1&amp;destination=Rob%27s+Auto+Repair%2C+7+Quail+Dr%2C+Ellisville%2C+MO+63021" target="_blank" rel="noopener">Get directions<svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></a></div><div class="map"><div class="map__fallback"><a href="https://www.google.com/maps/search/?api=1&amp;query=Rob%27s+Auto+Repair%2C+7+Quail+Dr%2C+Ellisville%2C+MO+63021" target="_blank" rel="noopener">Open the map in Google Maps</a></div><iframe title="Map showing Rob&#x27;s Auto Repair at 7 Quail Dr, Ellisville, MO 63021" src="https://www.google.com/maps?q=Rob%27s+Auto+Repair%2C+7+Quail+Dr%2C+Ellisville%2C+MO+63021&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe></div></div>
+</div></section>
+</main>
+<footer><div class="wrap">
+ <p class="fname">Rob&#x2019;s Auto Repair</p>
+ <div class="fgrid"><div><b>Address</b>7 Quail Dr<br>Ellisville, MO 63021</div><div><b>Phone</b><a href="tel:+16362564443">(636) 256-4443</a></div><div><b>Hours</b>Mon–Thu 8 AM–5 PM<br>Fri 8 AM–4 PM · Sat–Sun closed</div></div>
+ <p class="legal">Preview mockup prepared for Rob&#x27;s Auto Repair. Not affiliated with or published by the business. Details come from its public Google listing; services and quotes come from public Nextdoor and Loc8NearMe pages. No photos are used.</p>
+</div></footer>
+<script>
+/* Open-now badge, shop time (America/Chicago). ?now=D-HH:MM (D: 0=Sun) overrides, for screenshots only. */
+(function () {
+  var t = document.querySelector('[data-hours]');
+  if (!t || !window.Intl) return;
+  var tz = t.getAttribute('data-tz') || 'America/Chicago', H = {}, d, m, i;
+  var D = ['Sun','Mon','Tue','Wed','Thu','Fri','Sat'];
+  [].forEach.call(t.querySelectorAll('tr[data-d]'), function (r) { H[r.getAttribute('data-d')] = { o: r.getAttribute('data-o'), c: r.getAttribute('data-c') }; });
+  function mins(s) { var a = s.split(':'); return +a[0] * 60 + +a[1]; }
+  function fmt(s) { var a = s.split(':'), h = +a[0], ap = h >= 12 ? 'PM' : 'AM'; h = h % 12 || 12; return h + (a[1] !== '00' ? ':' + a[1] : '') + ' ' + ap; }
+  var q = location.search.match(/[?&]now=(\d)-(\d\d):(\d\d)/);
+  if (q) { d = +q[1]; m = +q[2] * 60 + +q[3]; }
+  else {
+    var p = {};
+    new Intl.DateTimeFormat('en-US', { timeZone: tz, weekday: 'short', hour: '2-digit', minute: '2-digit', hourCycle: 'h23' })
+      .formatToParts(new Date()).forEach(function (x) { p[x.type] = x.value; });
+    d = D.indexOf(p.weekday); m = (+p.hour % 24) * 60 + +p.minute;
+  }
+  if (d < 0) return;
+  var h = H[d], open = !!(h && h.o && m >= mins(h.o) && m < mins(h.c)), txt = '';
+  [].forEach.call(document.querySelectorAll('[data-hours] tr[data-d="' + d + '"], [data-day="' + d + '"]'), function (r) { r.classList.add('is-today'); });
+  if (open) txt = 'Open now · until ' + fmt(h.c);
+  else for (i = 0; i < 8; i++) {
+    var n = H[(d + i) % 7];
+    if (n && n.o && (i > 0 || m < mins(n.o))) { txt = 'Closed now · opens ' + (i === 0 ? 'today' : i === 1 ? 'tomorrow' : D[(d + i) % 7]) + ' ' + fmt(n.o); break; }
+  }
+  if (!txt) return;
+  document.documentElement.classList.add(open ? 'shop-open' : 'shop-closed');
+  [].forEach.call(document.querySelectorAll('[data-status]'), function (el) { el.textContent = txt; el.classList.add(open ? 'is-open' : 'is-closed'); });
+})();
+</script>
+</body>
+</html>
