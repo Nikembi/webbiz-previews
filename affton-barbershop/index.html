@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Affton Barbershop · Barbershop in Affton, St. Louis</title>
+<meta name="description" content="Affton Barbershop, 9785 MacKenzie Rd Ste 100B, St. Louis, MO 63123. Haircuts, fades and hot shaves. Text or call (314) 459-1784.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#15171C">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;1,400&amp;family=Outfit:wght@400;500&amp;display=swap">
+<!--
+DESIGN (Designer, 2026-11-29). Self-contained. Layout: L11 asymmetric grid, light level (Travis prefers the lighter, cleaner barbershop look).
+Idea: "Book by text." The listing says appointments are made by text, so the first button is a text message, not a call. One motif: a thin barber-pole stripe used as a rule.
+Type: Cormorant Garamond + Outfit (never used in the earlier 11). Palette: warm white, ink, barber red, navy.
+FACTS (prospects.csv, 2026-11-23): Affton; 9785 MacKenzie Rd Ste 100B, St. Louis, MO 63123; (314) 459-1784; Google 5.0 / 125; Google/Exa hours Tue-Fri 9-4, Sat 9-2, Sun-Mon closed; Facebook https://www.facebook.com/profile.php?id=100090345387974.
+SERVICES / HOUSE NOTES (listing text): haircuts, fades, hot shaves, old-school barbering; appointments by text; card payments accepted; no children under 12.
+REVIEWS: three quotes word for word (Andy M., Nick H., Perry F.).
+Not used: the Yahoo/Yelp and MyLocalBarber hours (Tue-Fri 10-5, Sat 10-1), which conflict with Google; "walk-ins when schedule permits" (tracker analysis, not listing text).
+-->
+<style>
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{margin:0;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+img,svg,iframe{display:block;max-width:100%}
+svg[hidden]{display:none}
+a{color:inherit}
+table{border-collapse:collapse}
+h1,h2,h3,p,blockquote,figure,ul,ol{margin:0}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.skip{position:absolute;left:12px;top:-80px;padding:10px 14px;border-radius:8px;z-index:9;background:#111;color:#fff;text-decoration:none}
+.skip:focus{top:12px}
+.ribbon{font:13px/1.4 system-ui,-apple-system,"Segoe UI",sans-serif;text-align:center;padding:8px 16px}
+.map{position:relative;overflow:hidden}
+.map iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.map__fallback{position:absolute;inset:0;display:grid;place-items:center;text-align:center;padding:24px}
+.ico{width:20px;height:20px;flex:none}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important;scroll-behavior:auto!important}}
+
+:root{--w:#FBFAF6;--w2:#F1EEE6;--ink:#15171C;--mute:#555A63;--red:#B0141F;--navy:#1F2F57;--rule:#DCD7CB;
+--d:"Cormorant Garamond",Garamond,serif;--t:"Outfit",system-ui,sans-serif}
+body{background:var(--w);color:var(--ink);font:400 17px/1.65 var(--t)}
+.ribbon{background:var(--w2);color:#3A3E46;border-bottom:1px solid var(--rule)}
+.wrap{max-width:1240px;margin:0 auto;padding:0 clamp(20px,4.5vw,64px)}
+.pole{height:8px;background:repeating-linear-gradient(-45deg,var(--red) 0 10px,var(--w) 10px 20px,var(--navy) 20px 30px,var(--w) 30px 40px)}
+.nav{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:20px 0;font-size:15px;color:var(--mute)}
+.nav a{text-decoration:none;color:var(--ink);font-variant-numeric:tabular-nums;padding:12px 0}
+.hero{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:24px;padding:clamp(40px,7vw,110px) 0 clamp(56px,7vw,110px)}
+.hero__name{grid-column:1/9}
+.k{font:500 12px/1.2 var(--t);letter-spacing:.2em;text-transform:uppercase;color:var(--red)}
+h1{font:500 clamp(68px,10vw,156px)/.86 var(--d);letter-spacing:-.02em;margin:18px 0 0}
+h1 em{display:block;font-style:italic;font-weight:400;padding-left:.5em}
+.lede{grid-column:2/8;margin-top:32px;font-size:clamp(18px,1.5vw,21px);color:var(--mute);max-width:36ch}
+.book{grid-column:9/13;grid-row:1/3;align-self:end;border-left:2px solid var(--ink);padding-left:28px}
+.book h2{font:500 clamp(36px,3.4vw,50px)/1 var(--d);margin:10px 0 14px}
+.book p{color:var(--mute);margin-bottom:18px}
+.status{display:flex;align-items:center;gap:10px;font-weight:500;color:var(--ink)!important}
+.status::before{content:"";width:10px;height:10px;border-radius:50%;background:#9AA0A8}
+.status.is-open::before{background:#1F8A4C}
+.btn{display:flex;align-items:center;justify-content:center;gap:10px;min-height:54px;padding:0 22px;border-radius:999px;font:500 17px/1 var(--t);text-decoration:none}
+.btns{display:grid;gap:10px}
+.btn--p{background:var(--ink);color:#fff}.btn--p:hover{background:var(--navy)}
+.btn--s{border:1.5px solid var(--ink)}.btn--s:hover{background:var(--w2)}
+.quotes{border-top:1px solid var(--rule);padding:clamp(64px,8vw,120px) 0}
+.qbig{font:italic 400 clamp(34px,4.2vw,62px)/1.12 var(--d);max-width:22ch;margin:22px 0 0}
+.qbig p::before{content:"\201C"}.qbig p::after{content:"\201D"}
+cite{display:block;font:500 12px/1.3 var(--t);letter-spacing:.18em;text-transform:uppercase;font-style:normal;color:var(--mute);margin-top:18px}
+.qrow{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:24px;margin-top:clamp(40px,5vw,72px)}
+.qrow blockquote{font:400 clamp(22px,1.9vw,28px)/1.3 var(--d);border-top:1px solid var(--ink);padding-top:18px}
+.qrow blockquote p::before{content:"\201C"}.qrow blockquote p::after{content:"\201D"}
+.qrow blockquote:nth-child(1){grid-column:3/8}.qrow blockquote:nth-child(2){grid-column:9/13}
+.rate{display:flex;align-items:baseline;gap:16px;margin-top:clamp(40px,5vw,72px);color:var(--mute);font-size:15px}
+.rate b{font:500 clamp(64px,7vw,104px)/1 var(--d);color:var(--ink)}
+.notes{background:var(--w2);padding:clamp(64px,8vw,120px) 0}
+.notes .wrap{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:24px}
+.notes__h{grid-column:1/5}
+h2.h{font:500 clamp(44px,4.6vw,68px)/.95 var(--d);margin-top:12px}
+.notes ul{grid-column:6/13;list-style:none;padding:0;border-top:1px solid var(--ink)}
+.notes li{display:grid;grid-template-columns:3em 1fr;padding:18px 0;border-bottom:1px solid var(--rule);font-size:clamp(18px,1.5vw,21px)}
+.notes li span{color:var(--red);font-size:13px;letter-spacing:.1em;padding-top:5px}
+.visit{padding:clamp(64px,8vw,120px) 0}
+.visit .wrap{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:24px;row-gap:40px}
+.visit__hrs{grid-column:1/6}.visit__map{grid-column:7/13}
+table.hours{width:100%;margin-top:22px}
+.hours th,.hours td{text-align:left;padding:12px 0;border-bottom:1px solid var(--rule);font-weight:500}
+.hours td{text-align:right;font-weight:400;font-variant-numeric:tabular-nums}
+.hours tr.off{color:#646973}
+.hours tr.is-today th::after{content:" · today";color:var(--red);font-weight:400}
+.small{font-size:15px;color:var(--mute);margin-top:14px}
+.addr{font:500 clamp(36px,3.6vw,52px)/1 var(--d);margin:12px 0 6px}
+.map{min-height:380px;margin-top:24px;border-radius:4px;background:#e2ddd2}
+.map iframe{filter:grayscale(1) contrast(1.04)}
+.links{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+footer{border-top:1px solid var(--rule);padding:56px 0 44px}
+.fname{font:500 clamp(40px,6vw,84px)/.9 var(--d);margin-bottom:24px}
+.fgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;padding:22px 0;border-top:1px solid var(--ink);border-bottom:1px solid var(--rule);font-size:16px}
+.fgrid b{display:block;font:500 11px/1 var(--t);letter-spacing:.2em;text-transform:uppercase;color:var(--red);margin-bottom:8px}
+.legal{margin-top:22px;font-size:14px;max-width:80ch;color:var(--mute)}
+:focus-visible{outline:3px solid var(--navy);outline-offset:3px}
+@media (max-width:900px){.hero__name,.lede,.book,.notes__h,.notes ul,.visit__hrs,.visit__map,.qrow blockquote:nth-child(n){grid-column:1/-1}.book{grid-row:auto;margin-top:40px}.notes ul{margin-top:28px}.qrow{row-gap:32px}.fgrid{grid-template-columns:1fr}}
+@media (max-width:520px){.nav span{display:none}.nav{justify-content:flex-end}h1{font-size:clamp(60px,18.5vw,92px)}h1 em{padding-left:.3em}.book{padding-left:20px}.map{min-height:300px}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="ribbon"><b>Preview mockup</b> prepared for Affton Barbershop · not published by the business</div>
+<svg xmlns="http://www.w3.org/2000/svg" hidden>
+ <symbol id="i-phone" viewBox="0 0 24 24"><path fill="currentColor" d="M5 3h3.5l1.7 4.4-2.3 1.4a11 11 0 0 0 6.3 6.3l1.4-2.3L20 14.5V18a2 2 0 0 1-2 2A15 15 0 0 1 3 5a2 2 0 0 1 2-2z"/></symbol>
+ <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+ <symbol id="i-ne" viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+ <symbol id="i-text" viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/></symbol>
+</svg>
+<div class="pole" aria-hidden="true"></div>
+<main id="main">
+<div class="wrap">
+ <div class="nav"><span>9785 MacKenzie Rd · Affton</span><a href="tel:+13144591784">(314) 459-1784</a></div>
+ <header class="hero" aria-labelledby="biz">
+  <div class="hero__name"><p class="k">Barbershop · Affton, MO</p><h1 id="biz">Affton <em>Barbershop</em></h1></div>
+  <p class="lede">Haircuts, fades, hot shaves and old-school barbering on MacKenzie Road.</p>
+  <div class="book"><p class="k">Appointments</p><h2>Book by text.</h2><p class="status" data-status>Tue–Fri 9–4 · Sat 9–2</p><div class="btns"><a class="btn btn--p" href="sms:+13144591784"><svg class="ico" aria-hidden="true"><use href="#i-text"/></svg>Text (314) 459-1784</a><a class="btn btn--s" href="tel:+13144591784"><svg class="ico" aria-hidden="true"><use href="#i-phone"/></svg>Call the shop</a></div></div>
+ </header>
+</div>
+<section class="quotes" aria-labelledby="q-h"><div class="wrap">
+ <h2 class="k" id="q-h">From the reviews</h2>
+ <blockquote class="qbig"><p>Mike is a great guy that lays a tight fade. His cuts leave you looking fresh, professional...</p><cite>Andy M. · Yelp via Yahoo Local · 11/19/26</cite></blockquote>
+ <div class="qrow"><blockquote><p>Mike is a great guy and does the best haircuts in town. His place is clean, and the music is always good and not too loud.</p><cite>Nick H. · Yelp via Yahoo Local · 06/06/25</cite></blockquote><blockquote><p>My regular barber shop was unexpectedly closed so I went to Affton Barber Shop and he graciously fit me into his already busy schedule.</p><cite>Perry F. · 03/11/26</cite></blockquote></div>
+ <p class="rate"><b>5.0</b>out of 5 on Google</p>
+</div></section>
+<section class="notes" aria-labelledby="n-h"><div class="wrap">
+ <div class="notes__h"><p class="k">The chair</p><h2 class="h" id="n-h">Cuts, shaves and house notes</h2><p class="small">From the shop&#x2019;s public listing.</p></div>
+ <ul><li><span>01</span>Haircuts and fades</li><li><span>02</span>Hot shaves</li><li><span>03</span>Old-school barbering</li><li><span>04</span>Appointments by text</li><li><span>05</span>Card payments accepted</li><li><span>06</span>No children under 12</li></ul>
+</div></section>
+<section class="visit" aria-labelledby="v-h"><div class="wrap">
+ <div class="visit__hrs"><p class="k">Hours</p><h2 class="h" id="v-h">Tuesday to Saturday</h2><table class="hours" data-hours data-tz="America/Chicago"><caption class="sr-only">Opening hours</caption><tbody><tr data-d="1" class="off"><th scope="row">Monday</th><td>Closed</td></tr><tr data-d="2" data-o="09:00" data-c="16:00"><th scope="row">Tuesday</th><td>9 AM – 4 PM</td></tr><tr data-d="3" data-o="09:00" data-c="16:00"><th scope="row">Wednesday</th><td>9 AM – 4 PM</td></tr><tr data-d="4" data-o="09:00" data-c="16:00"><th scope="row">Thursday</th><td>9 AM – 4 PM</td></tr><tr data-d="5" data-o="09:00" data-c="16:00"><th scope="row">Friday</th><td>9 AM – 4 PM</td></tr><tr data-d="6" data-o="09:00" data-c="14:00"><th scope="row">Saturday</th><td>9 AM – 2 PM</td></tr><tr data-d="0" class="off"><th scope="row">Sunday</th><td>Closed</td></tr></tbody></table><p class="small">Hours from the public Google listing. Text or call ahead.</p></div>
+ <div class="visit__map"><p class="k">Find the shop</p><p class="addr">9785 MacKenzie Rd, Ste 100B</p><p>St. Louis, MO 63123</p>
+  <div class="links"><a class="btn btn--p" href="https://www.google.com/maps/dir/?api=1&amp;destination=Affton+Barbershop%2C+9785+MacKenzie+Rd+Ste+100B%2C+St.+Louis%2C+MO+63123" target="_blank" rel="noopener">Directions<svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></a><a class="btn btn--s" href="https://www.facebook.com/profile.php?id=100090345387974" target="_blank" rel="noopener">Facebook<svg class="ico" aria-hidden="true"><use href="#i-ne"/></svg></a></div>
+  <div class="map"><div class="map__fallback"><a href="https://www.google.com/maps/search/?api=1&amp;query=Affton+Barbershop%2C+9785+MacKenzie+Rd+Ste+100B%2C+St.+Louis%2C+MO+63123" target="_blank" rel="noopener">Open the map in Google Maps</a></div><iframe title="Map showing Affton Barbershop at 9785 MacKenzie Rd Ste 100B, St. Louis, MO 63123" src="https://www.google.com/maps?q=Affton+Barbershop%2C+9785+MacKenzie+Rd+Ste+100B%2C+St.+Louis%2C+MO+63123&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe></div></div>
+</div></section>
+</main>
+<footer><div class="wrap">
+ <p class="fname">Affton Barbershop</p>
+ <div class="fgrid"><div><b>Address</b>9785 MacKenzie Rd, Ste 100B<br>St. Louis, MO 63123</div><div><b>Text or call</b><a href="tel:+13144591784">(314) 459-1784</a></div><div><b>Hours</b>Tue–Fri 9 AM–4 PM · Sat 9 AM–2 PM<br>Sun–Mon closed</div></div>
+ <p class="legal">Preview mockup prepared for Affton Barbershop. Not affiliated with or published by the business. Details come from its public Google listing; quotes come from public Yelp reviews shown on Yahoo Local and a public review. No photos are used.</p>
+</div></footer>
+<div class="pole" aria-hidden="true"></div>
+<script>
+/* Open-now badge, shop time (America/Chicago). ?now=D-HH:MM (D: 0=Sun) overrides, for screenshots only. */
+(function () {
+  var t = document.querySelector('[data-hours]');
+  if (!t || !window.Intl) return;
+  var tz = t.getAttribute('data-tz') || 'America/Chicago', H = {}, d, m, i;
+  var D = ['Sun','Mon','Tue','Wed','Thu','Fri','Sat'];
+  [].forEach.call(t.querySelectorAll('tr[data-d]'), function (r) { H[r.getAttribute('data-d')] = { o: r.getAttribute('data-o'), c: r.getAttribute('data-c') }; });
+  function mins(s) { var a = s.split(':'); return +a[0] * 60 + +a[1]; }
+  function fmt(s) { var a = s.split(':'), h = +a[0], ap = h >= 12 ? 'PM' : 'AM'; h = h % 12 || 12; return h + (a[1] !== '00' ? ':' + a[1] : '') + ' ' + ap; }
+  var q = location.search.match(/[?&]now=(\d)-(\d\d):(\d\d)/);
+  if (q) { d = +q[1]; m = +q[2] * 60 + +q[3]; }
+  else {
+    var p = {};
+    new Intl.DateTimeFormat('en-US', { timeZone: tz, weekday: 'short', hour: '2-digit', minute: '2-digit', hourCycle: 'h23' })
+      .formatToParts(new Date()).forEach(function (x) { p[x.type] = x.value; });
+    d = D.indexOf(p.weekday); m = (+p.hour % 24) * 60 + +p.minute;
+  }
+  if (d < 0) return;
+  var h = H[d], open = !!(h && h.o && m >= mins(h.o) && m < mins(h.c)), txt = '';
+  [].forEach.call(document.querySelectorAll('[data-hours] tr[data-d="' + d + '"], [data-day="' + d + '"]'), function (r) { r.classList.add('is-today'); });
+  if (open) txt = 'Open now · until ' + fmt(h.c);
+  else for (i = 0; i < 8; i++) {
+    var n = H[(d + i) % 7];
+    if (n && n.o && (i > 0 || m < mins(n.o))) { txt = 'Closed now · opens ' + (i === 0 ? 'today' : i === 1 ? 'tomorrow' : D[(d + i) % 7]) + ' ' + fmt(n.o); break; }
+  }
+  if (!txt) return;
+  document.documentElement.classList.add(open ? 'shop-open' : 'shop-closed');
+  [].forEach.call(document.querySelectorAll('[data-status]'), function (el) { el.textContent = txt; el.classList.add(open ? 'is-open' : 'is-closed'); });
+})();
+</script>
+</body>
+</html>
