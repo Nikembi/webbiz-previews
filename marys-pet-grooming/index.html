@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Mary&#x27;s Pet Grooming · Dog and cat grooming near The Hill, St. Louis</title>
+<meta name="description" content="Mary&#x27;s Pet Grooming, 3551 Brannon Ave, St. Louis, MO 63139. Crate-free dog grooming, nail trims and cat grooming. Call (314) 481-4466.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#3B44A6">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@600&amp;family=Atkinson+Hyperlegible:wght@400;700&amp;display=swap">
+<!--
+REDO (Designer, 2026-11-29) under Travis's standing design process. Previous version: index.before.html.
+User: a pet owner nearby, on a phone, deciding whether to bring their dog or cat in. Goal: know what Mary's does and how to reach it. Primary action: Call (hours are not published, so calling is the only reliable next step).
+Hierarchy: 1 the shop name + what it does, 2 the Call button with the hours-unknown status right above it, 3 the crate-free fact backed by a real quote.
+V3 BOLD direction: "No crates." said at poster scale on a full-bleed indigo band right after the Call button; everything else stays quiet so that one line is what people remember. (v2 quiet: index.v2-quiet.html)
+FACTS (prospects.csv, 2026-11-29): 3551 Brannon Ave, St. Louis, MO 63139; Northampton near The Hill / Southampton; (314) 481-4466; Google 5.0 / 64 (map card also 64); Facebook https://www.facebook.com/MarysPetGrooming; full-service dog grooming (bath, haircut, nails, ears); nail trims without a full groom; cats too; crate-free waiting, dogs socialize if they get along; cash or check per one review.
+HOURS: not shown (sources conflict; Builder asked for no hours and no open-now badge). The status component supports open / closed / unknown; this page renders only the unknown state, statically, with no open-now script.
+REVIEWS: three Google quotes via LocalityBiz / Poyst, word for word.
+Not used: unverified email, the 2019 negative Yelp review, maryspetgrooming.com (a PA business).
+-->
+<style>
+:root{
+  /* spacing: 4/8 scale */
+  --s-1:4px;--s-2:8px;--s-3:12px;--s-4:16px;--s-5:24px;--s-6:32px;--s-7:48px;--s-8:64px;--s-9:96px;
+  /* type: 5 sizes, 2 families, 2 weights each */
+  --font-display:"Fredoka",system-ui,sans-serif;--font-body:"Atkinson Hyperlegible",system-ui,sans-serif;
+  --fs-1:14px;--fs-2:18px;--fs-3:24px;--fs-4:40px;--fs-5:clamp(40px,4vw + 24px,64px);--fs-6:clamp(48px,19vw,256px);
+  --fw-regular:400;--fw-bold:700;--fw-display:600;
+  --lh-display:.88;--lh-tight:1.1;--lh-body:1.5;--measure:60ch;
+  /* color: neutrals + 1 primary + semantic */
+  --n-50:#FBF8F3;--n-100:#F2EDE4;--n-300:#D9D1C3;--n-600:#5A5866;--n-900:#1E1F2B;
+  --primary:#3B44A6;--primary-hover:#30388E;--primary-active:#262D73;--on-primary:#FBF8F3;
+  --success:#1E7A3F;--danger:#A12A2A;--unknown:var(--n-600);
+  /* shape */
+  --radius:12px;--radius-pill:999px;--border:1px solid var(--n-300);--border-strong:2px solid var(--n-900);
+  --focus:4px solid var(--primary);--shadow:none;
+  /* layout + motion */
+  --container:1200px;--tap:48px;--dur:200ms;--ease:cubic-bezier(.2,.8,.2,1);
+}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{margin:0;overflow-x:hidden;background:var(--n-50);color:var(--n-900);font:var(--fw-regular) var(--fs-2)/var(--lh-body) var(--font-body);-webkit-font-smoothing:antialiased}
+h1,h2,h3,p,ul,ol,blockquote,figure,dl,dd{margin:0}
+img,svg,iframe{display:block;max-width:100%}
+svg[hidden]{display:none}
+a{color:var(--primary);text-underline-offset:var(--s-1)}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+:focus-visible{outline:var(--focus);outline-offset:var(--s-1);border-radius:var(--s-1)}
+.skip{position:absolute;left:var(--s-3);top:calc(var(--s-9) * -1);padding:var(--s-3) var(--s-4);background:var(--n-900);color:var(--n-50);border-radius:var(--radius);z-index:1}
+.skip:focus{top:var(--s-3)}
+.ribbon{background:var(--n-900);color:var(--n-100);font-size:var(--fs-1);padding:var(--s-2) var(--s-4);text-align:center}
+.ribbon b{color:var(--n-50)}
+.ico{width:var(--s-5);height:var(--s-5);flex:none;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.wrap{max-width:var(--container);margin:0 auto;padding-inline:var(--s-5)}
+.label{font-size:var(--fs-1);font-weight:var(--fw-bold);letter-spacing:.08em;text-transform:uppercase;color:var(--n-600)}
+h1,h2,.display{font-family:var(--font-display);font-weight:var(--fw-display);line-height:var(--lh-tight);overflow-wrap:anywhere;hyphens:auto}
+h1{font-size:var(--fs-5);margin-block:var(--s-3) var(--s-4)}
+h2{font-size:var(--fs-4);margin-bottom:var(--s-5)}
+h3{font-size:var(--fs-3);font-family:var(--font-display);font-weight:var(--fw-display);line-height:var(--lh-tight)}
+.lede{font-size:var(--fs-3);line-height:var(--lh-body);max-width:28ch;margin-bottom:var(--s-5)}
+.band__big{white-space:nowrap}
+.muted{color:var(--n-600)}
+/* buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:var(--s-2);min-height:var(--tap);padding:var(--s-3) var(--s-5);border-radius:var(--radius-pill);font:var(--fw-bold) var(--fs-2)/var(--lh-tight) var(--font-body);text-decoration:none;border:var(--border-strong);transition:background-color var(--dur) var(--ease),color var(--dur) var(--ease),transform var(--dur) var(--ease)}
+.btn--primary{background:var(--primary);border-color:var(--primary);color:var(--on-primary)}
+.btn--primary:hover{background:var(--primary-hover);border-color:var(--primary-hover)}
+.btn--primary:active{background:var(--primary-active);transform:translateY(var(--s-1))}
+.btn--secondary{background:transparent;color:var(--n-900)}
+.btn--secondary:hover{background:var(--n-100)}
+.btn--secondary:active{background:var(--n-300);transform:translateY(var(--s-1))}
+.btn[aria-disabled="true"]{background:var(--n-100);border-color:var(--n-300);color:var(--n-600);pointer-events:none}
+.actions{display:flex;flex-wrap:wrap;gap:var(--s-3)}
+/* status badge: open / closed / unknown; icon + words, never color alone */
+.status{display:inline-flex;align-items:flex-start;gap:var(--s-2);padding:var(--s-2) var(--s-4) var(--s-2) var(--s-3);border:var(--border);border-radius:var(--radius);font-size:var(--fs-2);margin-bottom:var(--s-5);max-width:var(--measure)}
+.status .ico{margin-top:var(--s-1);width:var(--s-4);height:var(--s-4)}
+.status[data-state="open"]{color:var(--success);border-color:currentColor}
+.status[data-state="closed"]{color:var(--danger);border-color:currentColor}
+.status[data-state="unknown"]{color:var(--unknown)}
+.status b{color:var(--n-900)}
+/* hero */
+.hero{padding-block:var(--s-7)}
+.hero__grid{display:grid;gap:var(--s-7)}
+.rating{display:flex;align-items:center;gap:var(--s-2);margin-top:var(--s-5);font-size:var(--fs-1);color:var(--n-600)}
+.rating .ico{width:var(--s-4);height:var(--s-4);fill:var(--primary);stroke:var(--primary)}
+.rating b{font-size:var(--fs-2);color:var(--n-900)}
+.hero__body{max-width:var(--measure)}
+/* the one bold idea: "No crates." at poster scale on a full-bleed primary band */
+.band{background:var(--primary);color:var(--on-primary);padding-block:var(--s-7) var(--s-8)}
+.band__grid{display:grid;gap:var(--s-6)}
+.band__big{font-size:var(--fs-6);line-height:var(--lh-display);letter-spacing:-.02em;margin:0}
+.band__lead{font-size:var(--fs-3);max-width:24ch}
+.band blockquote{padding-top:var(--s-4);border-top:var(--s-1) solid var(--on-primary)}
+.band cite{color:var(--n-100)}
+blockquote p{max-width:var(--measure)}
+cite{display:block;margin-top:var(--s-2);font-size:var(--fs-1);font-style:normal;color:var(--n-600)}
+/* sections */
+.section{padding-block:var(--s-8);border-top:var(--border)}
+.section--tint{background:var(--n-100)}
+.section__grid{display:grid;gap:var(--s-6)}
+.list{list-style:none;padding:0;border-top:var(--border-strong)}
+.list li{display:grid;gap:var(--s-1);padding-block:var(--s-4);border-bottom:var(--border)}
+.list li span{color:var(--n-600)}
+.note{margin-top:var(--s-5);font-size:var(--fs-1);color:var(--n-600);max-width:var(--measure)}
+.quotes{display:grid;gap:var(--s-6)}
+.quotes blockquote{padding-top:var(--s-4);border-top:var(--border-strong)}
+.addr{font-size:var(--fs-4);margin-bottom:var(--s-2)}
+.map{position:relative;min-height:calc(var(--s-9) * 3);border:var(--border-strong);border-radius:var(--radius);overflow:hidden;background:var(--n-100)}
+.map iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.map__fallback{position:absolute;inset:0;display:grid;place-items:center;padding:var(--s-5)}
+footer{background:var(--n-900);color:var(--n-100);padding-block:var(--s-7)}
+footer a{color:var(--n-50)}
+footer :focus-visible{outline-color:var(--n-50)}
+.fname{font-size:var(--fs-4);color:var(--n-50);margin-bottom:var(--s-5)}
+.fgrid{display:grid;gap:var(--s-4);padding-block:var(--s-5);border-block:1px solid var(--n-600);font-size:var(--fs-1)}
+.fgrid dt{font-weight:var(--fw-bold);color:var(--n-50)}
+.legal{margin-top:var(--s-5);font-size:var(--fs-1);max-width:var(--measure)}
+@media (max-width:479px){.actions .btn{flex:1 1 100%}}
+@media (min-width:768px){
+  .wrap{padding-inline:var(--s-6)}
+  .section__grid{grid-template-columns:1fr 2fr;gap:var(--s-7)}
+  .quotes{grid-template-columns:1fr 1fr}
+  .band__grid{grid-template-columns:5fr 7fr;column-gap:var(--s-7);align-items:start}
+  .band__big{grid-column:1/-1}
+  .fgrid{grid-template-columns:repeat(3,1fr)}
+}
+@media (min-width:1024px){
+  .hero{padding-block:var(--s-8)}
+  .band{padding-block:var(--s-8) var(--s-9)}
+  .hero__body{max-width:none;display:grid;grid-template-columns:minmax(0,1fr) auto;column-gap:var(--s-8);align-items:end}
+  .hero__act .status{display:flex}
+  .section{padding-block:var(--s-9)}
+  .visit .section__grid{grid-template-columns:1fr 1fr;align-items:start}
+  .map{min-height:calc(var(--s-9) * 4)}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="ribbon"><b>Preview mockup</b> prepared for Mary&#x27;s Pet Grooming · not published by the business</div>
+<svg xmlns="http://www.w3.org/2000/svg" hidden>
+ <symbol id="i-phone" viewBox="0 0 24 24"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2"/></symbol>
+ <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-12a7 7 0 0 1 14 0c0 5.8-7 12-7 12z"/><circle cx="12" cy="9" r="2.5"/></symbol>
+ <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+ <symbol id="i-star" viewBox="0 0 24 24"><path d="m12 3 2.8 5.7 6.2.9-4.5 4.4 1 6.2L12 17.3 6.5 20.2l1-6.2L3 9.6l6.2-.9z"/></symbol>
+ <symbol id="i-out" viewBox="0 0 24 24"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></symbol>
+</svg>
+<main id="main">
+<header class="hero wrap" aria-labelledby="biz"><div class="hero__body"><div class="hero__id">
+  <p class="label">Pet grooming · St. Louis</p>
+  <h1 id="biz">Mary&#x2019;s Pet Grooming</h1>
+  <p class="lede">Dog and cat grooming on Brannon Avenue, near The Hill.</p>
+  </div><div class="hero__act">
+  <p class="status" data-state="unknown"><svg class="ico" aria-hidden="true"><use href="#i-clock"/></svg><span><b>Hours aren&#x2019;t posted online.</b> Call before you come.</span></p>
+  <div class="actions">
+   <a class="btn btn--primary" href="tel:+13144814466"><svg class="ico" aria-hidden="true"><use href="#i-phone"/></svg>Call (314) 481-4466</a>
+   <a class="btn btn--secondary" href="https://www.google.com/maps/dir/?api=1&amp;destination=Mary%27s+Pet+Grooming%2C+3551+Brannon+Ave%2C+St.+Louis%2C+MO+63139" target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#i-pin"/></svg>Get directions</a>
+  </div>
+  <p class="rating"><svg class="ico" aria-hidden="true"><use href="#i-star"/></svg><span><b>5.0</b> out of 5 from 64 Google reviews</span></p>
+</div></div></header>
+<section class="band" aria-labelledby="free-h"><div class="wrap band__grid">
+ <h2 id="free-h" class="band__big">No crates.</h2>
+ <p class="band__lead">Dogs that get along spend their wait together instead of locked up.</p>
+ <blockquote><p>Finally found our forever groomers. Mary &amp; her husband are so kind &amp; caring... Small town mom &amp; pop shop vibes, very clean, nice atmosphere. The best part is the dogs are not locked up while waiting, they get to socialize. Pricing is so low so, tip big, they deserve it!</p><cite>Lana Sikes, Google review via LocalityBiz</cite></blockquote>
+</div></section>
+<section class="section" aria-labelledby="svc-h"><div class="wrap section__grid">
+ <div><h2 id="svc-h">Grooming</h2><p class="muted">From the shop&#x2019;s Yahoo Local listing and customer reviews.</p></div>
+ <div>
+  <ul class="list">
+   <li><h3>Full groom for dogs</h3><span>Bath, haircut, nails and ears.</span></li>
+   <li><h3>Nail trim only</h3><span>No full groom needed.</span></li>
+   <li><h3>Cats</h3><span>Groomed here too.</span></li>
+  </ul>
+  <p class="note">Payment: one customer review says the shop takes cash or check.</p>
+ </div>
+</div></section>
+<section class="section section--tint" aria-labelledby="q-h"><div class="wrap section__grid">
+ <div><h2 id="q-h">What customers say</h2></div>
+ <div class="quotes">
+  <blockquote><p>I have been using Mary&#x27;s for at least 10 years. They are very friendly and very professional along with reasonable pricing. I can&#x27;t imagine going anyplace else. My little girl gets very excited to go in as soon as I park the car.</p><cite>Gregory Smith, Google review via LocalityBiz / Poyst</cite></blockquote>
+  <blockquote><p>I just stopped by today to get my dog&#x27;s nails trimmed, and had a wonderful experience. Beth and Lance helped me right away... Sometimes groomers don&#x27;t go short enough on my dog&#x27;s nails - but she was a pro.</p><cite>Morgan Wootten, Google review via LocalityBiz</cite></blockquote>
+ </div>
+</div></section>
+<section class="section visit" aria-labelledby="v-h"><div class="wrap section__grid">
+ <div>
+  <h2 id="v-h">Visit</h2>
+  <p class="addr display">3551 Brannon Ave</p>
+  <p class="muted" style="margin-bottom:var(--s-5)">St. Louis, MO 63139 · Northampton, near The Hill and Southampton</p>
+  <div class="actions">
+   <a class="btn btn--primary" href="https://www.google.com/maps/dir/?api=1&amp;destination=Mary%27s+Pet+Grooming%2C+3551+Brannon+Ave%2C+St.+Louis%2C+MO+63139" target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#i-pin"/></svg>Get directions</a>
+   <a class="btn btn--secondary" href="https://www.facebook.com/MarysPetGrooming" target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#i-out"/></svg>Open Facebook page</a>
+  </div>
+ </div>
+ <div class="map"><div class="map__fallback"><a href="https://www.google.com/maps/search/?api=1&amp;query=Mary%27s+Pet+Grooming%2C+3551+Brannon+Ave%2C+St.+Louis%2C+MO+63139" target="_blank" rel="noopener">Open the map in Google Maps</a></div><iframe title="Map showing Mary&#x27;s Pet Grooming at 3551 Brannon Ave, St. Louis, MO 63139" src="https://www.google.com/maps?q=Mary%27s+Pet+Grooming%2C+3551+Brannon+Ave%2C+St.+Louis%2C+MO+63139&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe></div>
+</div></section>
+</main>
+<footer><div class="wrap">
+ <p class="fname display">Mary&#x2019;s Pet Grooming</p>
+ <dl class="fgrid"><div><dt>Address</dt><dd>3551 Brannon Ave<br>St. Louis, MO 63139</dd></div><div><dt>Phone</dt><dd><a href="tel:+13144814466">(314) 481-4466</a></dd></div><div><dt>Hours</dt><dd>Not posted online. Call the shop.</dd></div></dl>
+ <p class="legal">Preview mockup prepared for Mary&#x27;s Pet Grooming. Not affiliated with or published by the business. Details come from its public Google listing; services come from Yahoo Local and reviews; quotes come from public Google reviews shown on LocalityBiz and Poyst. No photos are used.</p>
+</div></footer>
+</body>
+</html>
