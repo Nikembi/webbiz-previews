@@ -29,7 +29,7 @@ svg[hidden]{display:none}
 a{color:inherit}
 table{border-collapse:collapse}
 h1,h2,h3,p,blockquote,figure,ul,ol{margin:0}
-.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.sr-only{position:absolute;width:1px;height:1px;margin:-1px;padding:0;border:0;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 .skip{position:absolute;left:12px;top:-80px;padding:10px 14px;border-radius:8px;z-index:9;background:#111;color:#fff;text-decoration:none}
 .skip:focus{top:12px}
 .ribbon{font:13px/1.4 system-ui,-apple-system,"Segoe UI",sans-serif;text-align:center;padding:8px 16px}
@@ -101,7 +101,7 @@ footer{background:var(--red);color:#FFE9D6;padding:56px 0 44px}
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
-<div class="ribbon"><b>Preview mockup</b> prepared for The Rockin Redhead · not published by the business</div>
+<aside class="ribbon" aria-label="Preview notice"><b>Preview mockup</b> prepared for The Rockin Redhead · not published by the business</aside>
 <svg xmlns="http://www.w3.org/2000/svg" hidden>
  <symbol id="i-phone" viewBox="0 0 24 24"><path fill="currentColor" d="M5 3h3.5l1.7 4.4-2.3 1.4a11 11 0 0 0 6.3 6.3l1.4-2.3L20 14.5V18a2 2 0 0 1-2 2A15 15 0 0 1 3 5a2 2 0 0 1 2-2z"/></symbol>
  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></symbol>
