@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Oscar&#x27;s Barber Salon · Barbers and stylists in Berkeley, MO</title>
+<meta name="description" content="Oscar&#x27;s Barber Salon, 8438 Airport Rd, Berkeley, MO 63134. Barbering and hair styling for men, women and kids. Call (314) 521-4121.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#2E1C14">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Shrikhand&amp;family=Nunito+Sans:wght@400;800&amp;display=swap">
+<!--
+DESIGN (Designer, 2026-11-29). Self-contained. Layout: split hero (script name left, three-row "for men / women / kids" roll call right) + quote ribbon + visit. Level: light.
+Idea: "One chair for the whole family." Reviews describe barbers and stylists for men, women and kids and "a great family environment"; the hero is that roll call. Retro script for a long-running neighborhood shop's sign feel, without claiming any year.
+Type: Shrikhand + Nunito Sans (new pairing; Shrikhand was unused). Palette: cream, chocolate, tomato red, marigold.
+FACTS (prospects.csv, 2026-11-23): Berkeley; 8438 Airport Rd, Berkeley, MO 63134; (314) 521-4121; Google 4.6 / 50; Facebook https://facebook.com/144128325618140; barbering and hair styling for men, women and kids (from reviews).
+REVIEWS: three quotes word for word, including "someone Saturdays" as written.
+HOURS: none found, so no hours table and no open-now badge; the page says to call ahead.
+Activity flag: newest Google review found is from 2023; confirm the shop is still active before any pitch.
+-->
+<style>
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{margin:0;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+img,svg,iframe{display:block;max-width:100%}
+svg[hidden]{display:none}
+a{color:inherit}
+table{border-collapse:collapse}
+h1,h2,h3,p,blockquote,figure,ul,ol{margin:0}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.skip{position:absolute;left:12px;top:-80px;padding:10px 14px;border-radius:8px;z-index:9;background:#111;color:#fff;text-decoration:none}
+.skip:focus{top:12px}
+.ribbon{font:13px/1.4 system-ui,-apple-system,"Segoe UI",sans-serif;text-align:center;padding:8px 16px}
+.map{position:relative;overflow:hidden}
+.map iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.map__fallback{position:absolute;inset:0;display:grid;place-items:center;text-align:center;padding:24px}
+.ico{width:20px;height:20px;flex:none}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important;scroll-behavior:auto!important}}
+
+:root{--cream:#FFF8EC;--cream2:#F7ECD8;--choc:#2E1C14;--mute:#5E4A40;--tom:#A3261B;--mari:#E6A623;--rule:#E5D5BA;
+--d:"Shrikhand",Georgia,serif;--t:"Nunito Sans",system-ui,sans-serif}
+body{background:var(--cream);color:var(--choc);font:400 18px/1.6 var(--t)}
+.ribbon{background:var(--choc);color:#F3E6D2}.ribbon b{color:#fff}
+.wrap{max-width:1240px;margin:0 auto;padding:0 clamp(20px,4.5vw,64px)}
+.hero{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(28px,5vw,80px);align-items:center;padding-block:clamp(44px,7vw,112px)}
+.k{font:800 13px/1.2 var(--t);letter-spacing:.18em;text-transform:uppercase;color:var(--tom)}
+h1{margin:14px 0 22px}
+h1 .s{display:block;font:400 clamp(80px,11vw,168px)/.95 var(--d);color:var(--tom);letter-spacing:-.01em;text-shadow:.04em .04em 0 var(--mari)}
+h1 .b{display:block;font:800 clamp(22px,2.4vw,34px)/1.1 var(--t);letter-spacing:.3em;text-transform:uppercase;margin-top:10px;padding-left:.2em}
+.lede{max-width:38ch;color:var(--mute);margin-bottom:26px}
+.ctas{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:56px;padding:0 26px;border-radius:999px;font:800 17px/1 var(--t);text-decoration:none}
+.btn--p{background:var(--tom);color:#fff}.btn--p:hover{background:#8A1F16}
+.btn--s{border:2px solid var(--choc);color:var(--choc)}.btn--s:hover{background:var(--cream2)}
+.roll{list-style:none;padding:0;border-top:3px solid var(--choc)}
+.roll li{display:flex;align-items:baseline;gap:18px;padding:clamp(14px,1.8vw,24px) 0;border-bottom:1px solid var(--rule);font:400 clamp(40px,4.6vw,68px)/1 var(--d)}
+.roll li small{font:800 13px/1 var(--t);letter-spacing:.18em;text-transform:uppercase;color:var(--mute);min-width:3.2em}
+.roll li:nth-child(2){color:var(--tom)}
+.qs{background:var(--choc);color:#F7EDDD;padding:clamp(56px,7vw,104px) 0}
+.qs .k{color:var(--mari)}
+.qs__grid{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,3.5vw,48px);margin-top:24px;align-items:start}
+.qs blockquote p{font-size:clamp(18px,1.4vw,20px);line-height:1.55}
+.qs blockquote:first-child p{font:400 clamp(26px,2.6vw,38px)/1.2 var(--d);color:#fff}
+.qs blockquote p::before{content:"\201C"}.qs blockquote p::after{content:"\201D"}
+.qs cite{display:block;margin-top:14px;font:800 12px/1.3 var(--t);letter-spacing:.16em;text-transform:uppercase;font-style:normal;color:#E2CDB0}
+.rate{margin-top:40px;color:#E2CDB0;font-size:15px}
+.rate b{font:400 64px/1 var(--d);color:var(--mari);margin-right:12px;vertical-align:-10px}
+.visit{padding:clamp(64px,8vw,120px) 0}
+.visit .wrap{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(32px,5vw,80px);align-items:center}
+.addr{font:400 clamp(40px,4.4vw,64px)/1 var(--d);color:var(--tom);margin:12px 0 8px}
+.visit p{color:var(--mute)}
+.note{margin:24px 0;padding:18px 20px;background:var(--cream2);border-left:6px solid var(--mari)}
+.note b{color:var(--choc)}
+.map{min-height:400px;border-radius:24px;border:3px solid var(--choc);background:#eadfcb}
+.map iframe{filter:grayscale(.7) sepia(.2)}
+footer{border-top:3px solid var(--choc);padding:56px 0 44px}
+.fname{font:400 clamp(44px,6vw,88px)/1 var(--d);color:var(--tom);margin-bottom:24px}
+.fgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;padding:22px 0;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule);font-size:16px}
+.fgrid b{display:block;font:800 11px/1 var(--t);letter-spacing:.18em;text-transform:uppercase;color:var(--tom);margin-bottom:8px}
+.legal{margin-top:22px;font-size:14px;max-width:80ch;color:var(--mute)}
+:focus-visible{outline:3px solid var(--tom);outline-offset:3px}
+.qs :focus-visible{outline-color:#fff}
+@media (max-width:900px){.hero,.visit .wrap{grid-template-columns:minmax(0,1fr)}.qs__grid{grid-template-columns:1fr}.fgrid{grid-template-columns:1fr}}
+@media (max-width:560px){h1 .s{font-size:clamp(68px,21vw,100px)}h1 .b{letter-spacing:.22em;font-size:20px}.btn{width:100%}.map{min-height:300px}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="ribbon"><b>Preview mockup</b> prepared for Oscar&#x27;s Barber Salon · not published by the business</div>
+<svg xmlns="http://www.w3.org/2000/svg" hidden>
+ <symbol id="i-phone" viewBox="0 0 24 24"><path fill="currentColor" d="M5 3h3.5l1.7 4.4-2.3 1.4a11 11 0 0 0 6.3 6.3l1.4-2.3L20 14.5V18a2 2 0 0 1-2 2A15 15 0 0 1 3 5a2 2 0 0 1 2-2z"/></symbol>
+ <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+ <symbol id="i-ne" viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+ <symbol id="i-text" viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/></symbol>
+</svg>
+<main id="main">
+<header class="wrap hero" aria-labelledby="biz">
+ <div>
+  <p class="k">Barber salon · Airport Rd · Berkeley, MO</p>
+  <h1 id="biz"><span class="s">Oscar&#x2019;s</span><span class="b">Barber Salon</span></h1>
+  <p class="lede">Barbers and hair stylists for men, women and kids at 8438 Airport Road in Berkeley.</p>
+  <div class="ctas"><a class="btn btn--p" href="tel:+13145214121"><svg class="ico" aria-hidden="true"><use href="#i-phone"/></svg>Call (314) 521-4121</a><a class="btn btn--s" href="https://www.google.com/maps/dir/?api=1&amp;destination=Oscar%27s+Barber+Salon%2C+8438+Airport+Rd%2C+Berkeley%2C+MO+63134" target="_blank" rel="noopener">Directions<svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></a></div>
+ </div>
+ <ul class="roll" aria-label="Who the shop cuts for"><li><small>For</small>Men</li><li><small>For</small>Women</li><li><small>For</small>Kids</li></ul>
+</header>
+<section class="qs" aria-labelledby="q-h"><div class="wrap">
+ <h2 class="k" id="q-h">From the reviews</h2>
+ <div class="qs__grid">
+  <blockquote><p>Excellent place for a man to get groomed Oscar Bayless and his team of barbers and hair stylist are wonderful people</p><cite>Google review · 2022</cite></blockquote>
+  <blockquote><p>Awesome Barbers and Hairstylist also great family environment.</p><cite>Google review · 2017</cite></blockquote>
+  <blockquote><p>My son gets his hair cut here often someone Saturdays there is a bit of a wait.</p><cite>Review · 2021</cite></blockquote>
+ </div>
+ <p class="rate"><b>4.6</b>out of 5 on Google</p>
+</div></section>
+<section class="visit" aria-labelledby="v-h"><div class="wrap">
+ <div><p class="k">Visit</p><h2 class="sr-only" id="v-h">Address</h2><p class="addr">8438 Airport Rd</p><p>Berkeley, MO 63134</p>
+  <p class="note"><b>Call ahead for hours.</b> Reach the shop at <a href="tel:+13145214121">(314) 521-4121</a>.</p>
+  <div class="ctas"><a class="btn btn--p" href="https://www.google.com/maps/dir/?api=1&amp;destination=Oscar%27s+Barber+Salon%2C+8438+Airport+Rd%2C+Berkeley%2C+MO+63134" target="_blank" rel="noopener">Get directions<svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></a><a class="btn btn--s" href="https://facebook.com/144128325618140" target="_blank" rel="noopener">Facebook<svg class="ico" aria-hidden="true"><use href="#i-ne"/></svg></a></div></div>
+ <div class="map"><div class="map__fallback"><a href="https://www.google.com/maps/search/?api=1&amp;query=Oscar%27s+Barber+Salon%2C+8438+Airport+Rd%2C+Berkeley%2C+MO+63134" target="_blank" rel="noopener">Open the map in Google Maps</a></div><iframe title="Map showing Oscar&#x27;s Barber Salon at 8438 Airport Rd, Berkeley, MO 63134" src="https://www.google.com/maps?q=Oscar%27s+Barber+Salon%2C+8438+Airport+Rd%2C+Berkeley%2C+MO+63134&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe></div>
+</div></section>
+</main>
+<footer><div class="wrap">
+ <p class="fname">Oscar&#x2019;s Barber Salon</p>
+ <div class="fgrid"><div><b>Address</b>8438 Airport Rd<br>Berkeley, MO 63134</div><div><b>Phone</b><a href="tel:+13145214121">(314) 521-4121</a></div><div><b>Hours</b>Call the shop for current hours</div></div>
+ <p class="legal">Preview mockup prepared for Oscar&#x27;s Barber Salon. Not affiliated with or published by the business. Details come from its public Google listing; quotes come from public reviews. No photos are used.</p>
+</div></footer>
+<script>
+/* Open-now badge, shop time (America/Chicago). ?now=D-HH:MM (D: 0=Sun) overrides, for screenshots only. */
+(function () {
+  var t = document.querySelector('[data-hours]');
+  if (!t || !window.Intl) return;
+  var tz = t.getAttribute('data-tz') || 'America/Chicago', H = {}, d, m, i;
+  var D = ['Sun','Mon','Tue','Wed','Thu','Fri','Sat'];
+  [].forEach.call(t.querySelectorAll('tr[data-d]'), function (r) { H[r.getAttribute('data-d')] = { o: r.getAttribute('data-o'), c: r.getAttribute('data-c') }; });
+  function mins(s) { var a = s.split(':'); return +a[0] * 60 + +a[1]; }
+  function fmt(s) { var a = s.split(':'), h = +a[0], ap = h >= 12 ? 'PM' : 'AM'; h = h % 12 || 12; return h + (a[1] !== '00' ? ':' + a[1] : '') + ' ' + ap; }
+  var q = location.search.match(/[?&]now=(\d)-(\d\d):(\d\d)/);
+  if (q) { d = +q[1]; m = +q[2] * 60 + +q[3]; }
+  else {
+    var p = {};
+    new Intl.DateTimeFormat('en-US', { timeZone: tz, weekday: 'short', hour: '2-digit', minute: '2-digit', hourCycle: 'h23' })
+      .formatToParts(new Date()).forEach(function (x) { p[x.type] = x.value; });
+    d = D.indexOf(p.weekday); m = (+p.hour % 24) * 60 + +p.minute;
+  }
+  if (d < 0) return;
+  var h = H[d], open = !!(h && h.o && m >= mins(h.o) && m < mins(h.c)), txt = '';
+  [].forEach.call(document.querySelectorAll('[data-hours] tr[data-d="' + d + '"], [data-day="' + d + '"]'), function (r) { r.classList.add('is-today'); });
+  if (open) txt = 'Open now · until ' + fmt(h.c);
+  else for (i = 0; i < 8; i++) {
+    var n = H[(d + i) % 7];
+    if (n && n.o && (i > 0 || m < mins(n.o))) { txt = 'Closed now · opens ' + (i === 0 ? 'today' : i === 1 ? 'tomorrow' : D[(d + i) % 7]) + ' ' + fmt(n.o); break; }
+  }
+  if (!txt) return;
+  document.documentElement.classList.add(open ? 'shop-open' : 'shop-closed');
+  [].forEach.call(document.querySelectorAll('[data-status]'), function (el) { el.textContent = txt; el.classList.add(open ? 'is-open' : 'is-closed'); });
+})();
+</script>
+</body>
+</html>
