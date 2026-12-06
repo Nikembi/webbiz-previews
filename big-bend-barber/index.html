@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Big Bend Barber · Barbershop on S Big Bend Blvd, Richmond Heights</title>
+<meta name="description" content="Big Bend Barber, 2218 S Big Bend Blvd, St. Louis, MO 63117. Walk in only, cash only. Call (314) 778-1411.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#141414">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&amp;family=Work+Sans:wght@400;500;600&amp;display=swap">
+<!--
+DESIGN (Designer, 2026-11-29). Self-contained. Layout: "window rules" (L2 menu-board rows set as painted window lettering) with one sweeping curve. Level: light.
+Idea: "Walk in. Cash only. On the bend." The shop's two house rules, set the way a barbershop window would letter them, with one big curved line for Big Bend Blvd.
+Type: Alfa Slab One + Work Sans (new pairing, not in the earlier 11). Palette: warm white, ink, gold-leaf shadow, barber red.
+FACTS (prospects.csv, 2026-11-23): Richmond Heights; 2218 S Big Bend Blvd, St. Louis, MO 63117; (314) 778-1411; Google 4.5 / 192; Tue-Fri 8-5, Sat 7:30-1, Sun-Mon closed (hours vary per one review); walk-in only; cash only; men's haircuts; Facebook page.
+REVIEWS: two quotes word for word (Kristine R., Bob P.).
+Not used: "about $20" (one reviewer's figure, not a posted price), the mapsbud.top page, the Yelp fake-review claim.
+-->
+<style>
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{margin:0;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+img,svg,iframe{display:block;max-width:100%}
+svg[hidden]{display:none}
+a{color:inherit}
+table{border-collapse:collapse}
+h1,h2,h3,p,blockquote,figure,ul,ol{margin:0}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.skip{position:absolute;left:12px;top:-80px;padding:10px 14px;border-radius:8px;z-index:9;background:#111;color:#fff;text-decoration:none}
+.skip:focus{top:12px}
+.ribbon{font:13px/1.4 system-ui,-apple-system,"Segoe UI",sans-serif;text-align:center;padding:8px 16px}
+.map{position:relative;overflow:hidden}
+.map iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.map__fallback{position:absolute;inset:0;display:grid;place-items:center;text-align:center;padding:24px}
+.ico{width:20px;height:20px;flex:none}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important;scroll-behavior:auto!important}}
+
+:root{--w:#FAF8F3;--w2:#F0ECE2;--ink:#141414;--mute:#545150;--gold:#C9962B;--red:#A8161D;--rule:#DDD6C8;
+--d:"Alfa Slab One",Rockwell,serif;--t:"Work Sans",system-ui,sans-serif}
+body{background:var(--w);color:var(--ink);font:400 17px/1.6 var(--t)}
+.ribbon{background:var(--ink);color:#E8E4DA}.ribbon b{color:#fff}
+.wrap{max-width:1240px;margin:0 auto;padding:0 clamp(18px,4.5vw,64px)}
+.hero{position:relative;overflow:hidden;padding:clamp(36px,6vw,96px) 0 clamp(48px,6vw,96px)}
+.bend{position:absolute;inset:auto 0 0 0;width:100%;height:100%;pointer-events:none}
+.hero .wrap{position:relative}
+.k{font:600 13px/1.2 var(--t);letter-spacing:.18em;text-transform:uppercase;color:var(--red)}
+h1{font:400 clamp(60px,9vw,140px)/.92 var(--d);margin:16px 0 0;color:var(--ink);text-shadow:.05em .05em 0 var(--gold)}
+.rules{list-style:none;padding:0;margin:clamp(32px,4vw,56px) 0 0;max-width:780px;border-top:2px solid var(--ink)}
+.rules li{display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding:16px 0;border-bottom:1px solid var(--rule)}
+.rules b{font:400 clamp(30px,3.6vw,52px)/1 var(--d)}
+.rules span{color:var(--mute);font-size:15px;text-align:right}
+.row{display:flex;flex-wrap:wrap;align-items:center;gap:14px 24px;margin-top:32px}
+.status{display:inline-flex;align-items:center;gap:10px;font-weight:500}
+.status::before{content:"";width:10px;height:10px;border-radius:50%;background:#9A9690}
+.status.is-open::before{background:#1F8A4C}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:54px;padding:0 24px;font:600 17px/1 var(--t);text-decoration:none;border:2px solid var(--ink)}
+.btn--p{background:var(--ink);color:#fff}.btn--p:hover{background:#333}
+.btn--s:hover{background:var(--w2)}
+.q{background:var(--w2);padding:clamp(56px,7vw,104px) 0}
+.q__grid{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:clamp(28px,5vw,72px);align-items:end;margin-top:22px}
+.q blockquote p{font:400 clamp(22px,2vw,30px)/1.35 var(--t)}
+.q blockquote:first-child p{font:400 clamp(28px,3vw,44px)/1.2 var(--d)}
+.q blockquote p::before{content:"\201C"}.q blockquote p::after{content:"\201D"}
+.q cite{display:block;margin-top:14px;font:600 12px/1.3 var(--t);letter-spacing:.16em;text-transform:uppercase;font-style:normal;color:var(--mute)}
+.rate{margin-top:clamp(36px,4vw,56px);font-size:15px;color:var(--mute)}
+.rate b{font:400 clamp(44px,4vw,60px)/1 var(--d);color:var(--ink);margin-right:10px;vertical-align:-6px}
+.visit{padding:clamp(64px,8vw,120px) 0}
+.visit .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,6vw,96px)}
+h2.h{font:400 clamp(38px,4vw,58px)/1 var(--d);margin-top:12px}
+table.hours{width:100%;margin-top:22px}
+.hours th,.hours td{text-align:left;padding:12px 0;border-bottom:1px solid var(--rule);font-weight:600}
+.hours td{text-align:right;font-weight:400;font-variant-numeric:tabular-nums}
+.hours tr.off{color:#64605C}
+.hours tr.is-today th{color:var(--red)}
+.hours tr.is-today td{font-weight:600}
+.small{font-size:15px;color:var(--mute);margin-top:14px}
+.addr{font:400 clamp(34px,3.4vw,50px)/1.02 var(--d);margin:12px 0 6px}
+.map{min-height:380px;margin-top:24px;border:2px solid var(--ink);background:#e4dfd4}
+.map iframe{filter:grayscale(1) contrast(1.05)}
+footer{border-top:2px solid var(--ink);padding:56px 0 44px}
+.fname{font:400 clamp(40px,6vw,84px)/.95 var(--d);margin-bottom:24px;text-shadow:.05em .05em 0 var(--gold)}
+.fgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;padding:22px 0;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule);font-size:16px}
+.fgrid b{display:block;font:600 11px/1 var(--t);letter-spacing:.18em;text-transform:uppercase;color:var(--red);margin-bottom:8px}
+.legal{margin-top:22px;font-size:14px;max-width:80ch;color:var(--mute)}
+:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+@media (max-width:900px){.q__grid,.visit .wrap{grid-template-columns:minmax(0,1fr)}.fgrid{grid-template-columns:1fr}}
+@media (max-width:560px){h1{font-size:clamp(50px,15.5vw,80px)}.rules li{flex-direction:column;gap:4px}.rules span{text-align:left}.btn{width:100%}.map{min-height:300px}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="ribbon"><b>Preview mockup</b> prepared for Big Bend Barber · not published by the business</div>
+<svg xmlns="http://www.w3.org/2000/svg" hidden>
+ <symbol id="i-phone" viewBox="0 0 24 24"><path fill="currentColor" d="M5 3h3.5l1.7 4.4-2.3 1.4a11 11 0 0 0 6.3 6.3l1.4-2.3L20 14.5V18a2 2 0 0 1-2 2A15 15 0 0 1 3 5a2 2 0 0 1 2-2z"/></symbol>
+ <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+ <symbol id="i-ne" viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+ <symbol id="i-text" viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/></symbol>
+</svg>
+<main id="main">
+<header class="hero" aria-labelledby="biz"><svg class="bend" viewBox="0 0 1440 700" preserveAspectRatio="none" aria-hidden="true"><path d="M1500 40 C 1180 60, 1020 120, 980 330 S 760 640, -40 660" fill="none" stroke="#C9962B" stroke-opacity=".32" stroke-width="22" stroke-linecap="round" vector-effect="non-scaling-stroke"/></svg>
+ <div class="wrap">
+  <p class="k">Barbershop · S Big Bend Blvd · Richmond Heights</p>
+  <h1 id="biz">Big Bend<br>Barber</h1>
+  <ul class="rules" aria-label="How the shop works">
+   <li><b>Walk in.</b><span>No appointments. Walk in only.</span></li>
+   <li><b>Cash only.</b><span>Bring cash for your cut.</span></li>
+   <li><b>Men&#x2019;s cuts.</b><span>Tuesday to Saturday.</span></li>
+  </ul>
+  <div class="row"><p class="status" data-status>Tue–Fri 8–5 · Sat 7:30–1</p><a class="btn btn--p" href="tel:+13147781411"><svg class="ico" aria-hidden="true"><use href="#i-phone"/></svg>Call (314) 778-1411</a><a class="btn btn--s" href="https://www.google.com/maps/dir/?api=1&amp;destination=Big+Bend+Barber%2C+2218+S+Big+Bend+Blvd%2C+St.+Louis%2C+MO+63117" target="_blank" rel="noopener">Directions<svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></a></div>
+ </div>
+</header>
+<section class="q" aria-labelledby="q-h"><div class="wrap">
+ <h2 class="k" id="q-h">From the reviews</h2>
+ <div class="q__grid">
+  <blockquote><p>Great locally owned/old school barber that cares about his customers.</p><cite>Bob P. · Yelp · 02/17/24</cite></blockquote>
+  <blockquote><p>Walk in only. Cash only. Hours vary. BUT THE BARBER Randy....he did such a fine job on my husbands hair.</p><cite>Kristine R. · Yelp via Yahoo Local · 06/07/26</cite></blockquote>
+ </div>
+ <p class="rate"><b>4.5</b>out of 5 on Google</p>
+</div></section>
+<section class="visit" aria-labelledby="v-h"><div class="wrap">
+ <div><p class="k">Hours</p><h2 class="h" id="v-h">Saturdays from 7:30</h2><table class="hours" data-hours data-tz="America/Chicago"><caption class="sr-only">Opening hours</caption><tbody><tr data-d="1" class="off"><th scope="row">Monday</th><td>Closed</td></tr><tr data-d="2" data-o="08:00" data-c="17:00"><th scope="row">Tuesday</th><td>8 AM – 5 PM</td></tr><tr data-d="3" data-o="08:00" data-c="17:00"><th scope="row">Wednesday</th><td>8 AM – 5 PM</td></tr><tr data-d="4" data-o="08:00" data-c="17:00"><th scope="row">Thursday</th><td>8 AM – 5 PM</td></tr><tr data-d="5" data-o="08:00" data-c="17:00"><th scope="row">Friday</th><td>8 AM – 5 PM</td></tr><tr data-d="6" data-o="07:30" data-c="13:00"><th scope="row">Saturday</th><td>7:30 AM – 1 PM</td></tr><tr data-d="0" class="off"><th scope="row">Sunday</th><td>Closed</td></tr></tbody></table><p class="small">Hours from the public Google listing. Hours can vary, so call ahead.</p></div>
+ <div><p class="k">Find the shop</p><p class="addr">2218 S Big Bend Blvd</p><p>St. Louis, MO 63117 · Richmond Heights</p>
+  <div class="row" style="margin-top:20px"><a class="btn btn--p" href="https://www.google.com/maps/dir/?api=1&amp;destination=Big+Bend+Barber%2C+2218+S+Big+Bend+Blvd%2C+St.+Louis%2C+MO+63117" target="_blank" rel="noopener">Get directions<svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></a><a class="btn btn--s" href="https://www.facebook.com/pages/Big-Bend-Barber-Shop/140998682605080" target="_blank" rel="noopener">Facebook<svg class="ico" aria-hidden="true"><use href="#i-ne"/></svg></a></div>
+  <div class="map"><div class="map__fallback"><a href="https://www.google.com/maps/search/?api=1&amp;query=Big+Bend+Barber%2C+2218+S+Big+Bend+Blvd%2C+St.+Louis%2C+MO+63117" target="_blank" rel="noopener">Open the map in Google Maps</a></div><iframe title="Map showing Big Bend Barber at 2218 S Big Bend Blvd, St. Louis, MO 63117" src="https://www.google.com/maps?q=Big+Bend+Barber%2C+2218+S+Big+Bend+Blvd%2C+St.+Louis%2C+MO+63117&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe></div></div>
+</div></section>
+</main>
+<footer><div class="wrap">
+ <p class="fname">Big Bend Barber</p>
+ <div class="fgrid"><div><b>Address</b>2218 S Big Bend Blvd<br>St. Louis, MO 63117</div><div><b>Phone</b><a href="tel:+13147781411">(314) 778-1411</a></div><div><b>Hours</b>Tue–Fri 8 AM–5 PM · Sat 7:30 AM–1 PM<br>Sun–Mon closed · walk in only, cash only</div></div>
+ <p class="legal">Preview mockup prepared for Big Bend Barber. Not affiliated with or published by the business. Details come from its public Google listing; quotes come from public Yelp reviews. No photos are used.</p>
+</div></footer>
+<script>
+/* Open-now badge, shop time (America/Chicago). ?now=D-HH:MM (D: 0=Sun) overrides, for screenshots only. */
+(function () {
+  var t = document.querySelector('[data-hours]');
+  if (!t || !window.Intl) return;
+  var tz = t.getAttribute('data-tz') || 'America/Chicago', H = {}, d, m, i;
+  var D = ['Sun','Mon','Tue','Wed','Thu','Fri','Sat'];
+  [].forEach.call(t.querySelectorAll('tr[data-d]'), function (r) { H[r.getAttribute('data-d')] = { o: r.getAttribute('data-o'), c: r.getAttribute('data-c') }; });
+  function mins(s) { var a = s.split(':'); return +a[0] * 60 + +a[1]; }
+  function fmt(s) { var a = s.split(':'), h = +a[0], ap = h >= 12 ? 'PM' : 'AM'; h = h % 12 || 12; return h + (a[1] !== '00' ? ':' + a[1] : '') + ' ' + ap; }
+  var q = location.search.match(/[?&]now=(\d)-(\d\d):(\d\d)/);
+  if (q) { d = +q[1]; m = +q[2] * 60 + +q[3]; }
+  else {
+    var p = {};
+    new Intl.DateTimeFormat('en-US', { timeZone: tz, weekday: 'short', hour: '2-digit', minute: '2-digit', hourCycle: 'h23' })
+      .formatToParts(new Date()).forEach(function (x) { p[x.type] = x.value; });
+    d = D.indexOf(p.weekday); m = (+p.hour % 24) * 60 + +p.minute;
+  }
+  if (d < 0) return;
+  var h = H[d], open = !!(h && h.o && m >= mins(h.o) && m < mins(h.c)), txt = '';
+  [].forEach.call(document.querySelectorAll('[data-hours] tr[data-d="' + d + '"], [data-day="' + d + '"]'), function (r) { r.classList.add('is-today'); });
+  if (open) txt = 'Open now · until ' + fmt(h.c);
+  else for (i = 0; i < 8; i++) {
+    var n = H[(d + i) % 7];
+    if (n && n.o && (i > 0 || m < mins(n.o))) { txt = 'Closed now · opens ' + (i === 0 ? 'today' : i === 1 ? 'tomorrow' : D[(d + i) % 7]) + ' ' + fmt(n.o); break; }
+  }
+  if (!txt) return;
+  document.documentElement.classList.add(open ? 'shop-open' : 'shop-closed');
+  [].forEach.call(document.querySelectorAll('[data-status]'), function (el) { el.textContent = txt; el.classList.add(open ? 'is-open' : 'is-closed'); });
+})();
+</script>
+</body>
+</html>
