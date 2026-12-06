@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Rich&#x27;s Hair Salon · Hair salon in Maplewood, MO</title>
+<meta name="description" content="Rich&#x27;s Hair Salon, 7400 Manchester Rd, Maplewood, MO 63143. Haircuts, color, highlights and styling by appointment. Call (314) 645-7292.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#3B4628">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Zilla+Slab:wght@400;700&amp;family=Public+Sans:wght@400;600;700&amp;display=swap">
+<!--
+DESIGN (Designer, 2026-11-29). Self-contained. Layout: split hero with a rotary phone dial (SVG) + quote wall of four + plain service rows. Level: medium-light.
+Idea: "Book the old way: call Rich." Appointments are by phone and a reviewer calls it a "great local old time barbershop" that usually doesn't do walk-ins, so the hero object is a rotary dial with the shop's number in the center.
+Type: Zilla Slab + Public Sans (new pairing). Palette: olive, cream, mustard.
+FACTS (prospects.csv, 2026-11-29): Maplewood; 7400 Manchester Rd, Maplewood, MO 63143; (314) 645-7292; Google 4.8 / 68; Tue-Thu 9-7, Fri 9-5, Sat 9-4, Sun-Mon closed; Facebook https://www.facebook.com/RichsHairShop/; owner Rich Ragsdale (City of Maplewood makers page); appointments by phone.
+SERVICES: haircuts, color, highlights, styling (City of Maplewood page and reviews).
+REVIEWS: four quotes word for word (Yelp via Yahoo Local, Birdeye), lowercase name as written.
+Not used: jmarief50@gmail.com (unverified).
+Sibling note: Bouffant Daddy is on the same road (7276 Manchester); this page is quiet olive/cream with a slab face, Bouffant is loud tangerine with a fat Didone.
+-->
+<style>
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{margin:0;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+img,svg,iframe{display:block;max-width:100%}
+svg[hidden]{display:none}
+a{color:inherit}
+table{border-collapse:collapse}
+h1,h2,h3,p,blockquote,figure,ul,ol{margin:0}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.skip{position:absolute;left:12px;top:-80px;padding:10px 14px;border-radius:8px;z-index:9;background:#111;color:#fff;text-decoration:none}
+.skip:focus{top:12px}
+.ribbon{font:13px/1.4 system-ui,-apple-system,"Segoe UI",sans-serif;text-align:center;padding:8px 16px}
+.map{position:relative;overflow:hidden}
+.map iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.map__fallback{position:absolute;inset:0;display:grid;place-items:center;text-align:center;padding:24px}
+.ico{width:20px;height:20px;flex:none}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important;scroll-behavior:auto!important}}
+
+:root{--cream:#F8F3E6;--cream2:#EFE7D3;--olive:#3B4628;--olive2:#4C5A34;--ink:#1F2218;--mute:#55594B;--mus:#D9A520;--rule:#DCD2BA;
+--d:"Zilla Slab",Rockwell,serif;--t:"Public Sans",system-ui,sans-serif}
+body{background:var(--cream);color:var(--ink);font:400 18px/1.6 var(--t)}
+.ribbon{background:var(--olive);color:#ECEBDD}.ribbon b{color:#fff}
+.wrap{max-width:1240px;margin:0 auto;padding:0 clamp(20px,4.5vw,64px)}
+.hero{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(28px,5vw,80px);align-items:center;padding-block:clamp(40px,6vw,96px)}
+.k{font:700 13px/1.2 var(--t);letter-spacing:.16em;text-transform:uppercase;color:#7A5A06}
+h1{font:700 clamp(62px,8.4vw,128px)/.9 var(--d);letter-spacing:-.02em;color:var(--olive);margin:16px 0 22px}
+h1 span{display:block;font-weight:400;color:var(--ink)}
+.lede{max-width:36ch;color:var(--mute);margin-bottom:24px;font-size:clamp(18px,1.5vw,21px)}
+.status{display:inline-flex;align-items:center;gap:10px;font-weight:600;margin-bottom:20px}
+.status::before{content:"";width:10px;height:10px;border-radius:50%;background:#9A9D90}
+.status.is-open::before{background:#1F8A4C}
+.ctas{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:56px;padding:0 24px;border-radius:8px;font:700 17px/1 var(--t);text-decoration:none}
+.btn--p{background:var(--olive);color:#fff}.btn--p:hover{background:var(--olive2)}
+.btn--s{border:2px solid var(--olive);color:var(--olive)}.btn--s:hover{background:var(--cream2)}
+.dial{width:100%;max-width:440px;justify-self:center}
+.dial text{font-family:var(--d);font-variant-numeric:lining-nums}
+.q{background:var(--olive);color:#EDEBDD;padding:clamp(64px,8vw,120px) 0}
+.q .k{color:#EBC04A}
+.q__grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(28px,4vw,56px) clamp(28px,5vw,80px);margin-top:28px}
+.q blockquote{border-left:4px solid var(--mus);padding-left:22px}
+.q blockquote p{font:400 clamp(22px,2vw,30px)/1.3 var(--d);color:#fff}
+.q blockquote p::before{content:"\201C"}.q blockquote p::after{content:"\201D"}
+.q cite{display:block;margin-top:12px;font:700 12px/1.3 var(--t);letter-spacing:.14em;text-transform:uppercase;font-style:normal;color:#D6D4BF}
+.rate{margin-top:44px;color:#D6D4BF;font-size:15px}
+.rate b{font:700 64px/1 var(--d);color:var(--mus);margin-right:12px;vertical-align:-10px}
+.svc{padding:clamp(64px,8vw,120px) 0}
+.svc .wrap{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(32px,6vw,96px)}
+h2.h{font:700 clamp(40px,4.4vw,64px)/1 var(--d);color:var(--olive);margin-top:12px}
+.rows{list-style:none;padding:0;border-top:2px solid var(--olive)}
+.rows li{display:flex;justify-content:space-between;gap:16px;padding:18px 0;border-bottom:1px solid var(--rule);font:400 clamp(24px,2.2vw,32px)/1.1 var(--d)}
+.rows li span{font:400 15px/1.4 var(--t);color:var(--mute);align-self:center;text-align:right}
+.src{font-size:15px;color:var(--mute);margin-top:14px;max-width:36ch}
+.visit{background:var(--cream2);padding:clamp(64px,8vw,120px) 0}
+.visit .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,6vw,96px)}
+table.hours{width:100%;margin-top:22px}
+.hours th,.hours td{text-align:left;padding:12px 0;border-bottom:1px solid var(--rule);font-weight:600}
+.hours td{text-align:right;font-weight:400;font-variant-numeric:tabular-nums}
+.hours tr.off{color:#646859}
+.hours tr.is-today th,.hours tr.is-today td{color:var(--olive);font-weight:700}
+.hours tr.is-today th::before{content:"\25B8  ";color:#7A5A06}
+.small{font-size:15px;color:var(--mute);margin-top:14px}
+.addr{font:700 clamp(38px,4vw,58px)/1 var(--d);color:var(--olive);margin:12px 0 6px}
+.map{min-height:380px;margin-top:24px;border:3px solid var(--olive);border-radius:8px;background:#e1d9c4}
+.map iframe{filter:grayscale(.8) sepia(.25)}
+footer{background:var(--ink);color:#ECEBDD;padding:56px 0 44px}
+.fname{font:700 clamp(44px,6vw,88px)/.95 var(--d);color:#fff;margin-bottom:24px}
+.fgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;padding:22px 0;border-top:1px solid #45493A;border-bottom:1px solid #45493A;font-size:16px}
+.fgrid b{display:block;font:700 11px/1 var(--t);letter-spacing:.16em;text-transform:uppercase;color:var(--mus);margin-bottom:8px}
+.legal{margin-top:22px;font-size:14px;max-width:80ch;color:#CFCDBC}
+:focus-visible{outline:3px solid #7A5A06;outline-offset:3px}
+.q :focus-visible,footer :focus-visible{outline-color:#fff}
+@media (max-width:900px){.hero,.svc .wrap,.visit .wrap{grid-template-columns:minmax(0,1fr)}.q__grid{grid-template-columns:1fr}.dial{max-width:340px}.fgrid{grid-template-columns:1fr}}
+@media (max-width:560px){h1{font-size:clamp(54px,16vw,80px)}.btn{width:100%}.dial{max-width:280px}.rows li{flex-direction:column;gap:4px}.rows li span{text-align:left}.map{min-height:300px}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="ribbon"><b>Preview mockup</b> prepared for Rich&#x27;s Hair Salon · not published by the business</div>
+<svg xmlns="http://www.w3.org/2000/svg" hidden>
+ <symbol id="i-phone" viewBox="0 0 24 24"><path fill="currentColor" d="M5 3h3.5l1.7 4.4-2.3 1.4a11 11 0 0 0 6.3 6.3l1.4-2.3L20 14.5V18a2 2 0 0 1-2 2A15 15 0 0 1 3 5a2 2 0 0 1 2-2z"/></symbol>
+ <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+ <symbol id="i-ne" viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+ <symbol id="i-text" viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/></symbol>
+</svg>
+<main id="main">
+<header class="wrap hero" aria-labelledby="biz">
+ <div>
+  <p class="k">Hair salon · Manchester Rd · Maplewood</p>
+  <h1 id="biz">Rich&#x2019;s <span>Hair Salon</span></h1>
+  <p class="lede">Rich Ragsdale&#x2019;s full-service salon on Manchester Road: haircuts, color, highlights and styling, by appointment over the phone.</p>
+  <p class="status" data-status>Tue–Thu 9–7 · Fri 9–5 · Sat 9–4</p>
+  <div class="ctas"><a class="btn btn--p" href="tel:+13146457292"><svg class="ico" aria-hidden="true"><use href="#i-phone"/></svg>Call (314) 645-7292</a><a class="btn btn--s" href="https://www.google.com/maps/dir/?api=1&amp;destination=Rich%27s+Hair+Salon%2C+7400+Manchester+Rd%2C+Maplewood%2C+MO+63143" target="_blank" rel="noopener">Directions<svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></a></div>
+ </div>
+ <svg class="dial" viewBox="0 0 440 440" role="img" aria-label="Illustration: a rotary phone dial with the salon's number, (314) 645-7292, in the center">
+ <circle cx="220" cy="220" r="214" fill="#3B4628"/><circle cx="220" cy="220" r="196" fill="#4C5A34"/><circle cx="295.0" cy="90.1" r="30" fill="#F8F3E6" stroke="#3B4628" stroke-width="3"/><text x="295.0" y="100.1" text-anchor="middle" font-size="28" font-weight="700" fill="#3B4628">1</text><circle cx="220.0" cy="70.0" r="30" fill="#F8F3E6" stroke="#3B4628" stroke-width="3"/><text x="220.0" y="80.0" text-anchor="middle" font-size="28" font-weight="700" fill="#3B4628">2</text><circle cx="145.0" cy="90.1" r="30" fill="#F8F3E6" stroke="#3B4628" stroke-width="3"/><text x="145.0" y="100.1" text-anchor="middle" font-size="28" font-weight="700" fill="#3B4628">3</text><circle cx="90.1" cy="145.0" r="30" fill="#F8F3E6" stroke="#3B4628" stroke-width="3"/><text x="90.1" y="155.0" text-anchor="middle" font-size="28" font-weight="700" fill="#3B4628">4</text><circle cx="70.0" cy="220.0" r="30" fill="#F8F3E6" stroke="#3B4628" stroke-width="3"/><text x="70.0" y="230.0" text-anchor="middle" font-size="28" font-weight="700" fill="#3B4628">5</text><circle cx="90.1" cy="295.0" r="30" fill="#F8F3E6" stroke="#3B4628" stroke-width="3"/><text x="90.1" y="305.0" text-anchor="middle" font-size="28" font-weight="700" fill="#3B4628">6</text><circle cx="145.0" cy="349.9" r="30" fill="#F8F3E6" stroke="#3B4628" stroke-width="3"/><text x="145.0" y="359.9" text-anchor="middle" font-size="28" font-weight="700" fill="#3B4628">7</text><circle cx="220.0" cy="370.0" r="30" fill="#F8F3E6" stroke="#3B4628" stroke-width="3"/><text x="220.0" y="380.0" text-anchor="middle" font-size="28" font-weight="700" fill="#3B4628">8</text><circle cx="295.0" cy="349.9" r="30" fill="#F8F3E6" stroke="#3B4628" stroke-width="3"/><text x="295.0" y="359.9" text-anchor="middle" font-size="28" font-weight="700" fill="#3B4628">9</text><circle cx="349.9" cy="295.0" r="30" fill="#F8F3E6" stroke="#3B4628" stroke-width="3"/><text x="349.9" y="305.0" text-anchor="middle" font-size="28" font-weight="700" fill="#3B4628">0</text>
+ <circle cx="220" cy="220" r="92" fill="#F8F3E6"/><circle cx="220" cy="220" r="84" fill="none" stroke="#D9A520" stroke-width="3"/>
+ <text x="220" y="204" text-anchor="middle" font-size="18" fill="#55594B" letter-spacing="2">RICH&#x2019;S</text>
+ <text x="220" y="236" text-anchor="middle" font-size="25" font-weight="700" fill="#1F2218">(314)</text>
+ <text x="220" y="264" text-anchor="middle" font-size="25" font-weight="700" fill="#1F2218">645-7292</text>
+ <path d="M372 300 l40 30" stroke="#D9A520" stroke-width="12" stroke-linecap="round"/>
+</svg>
+</header>
+<section class="q" aria-labelledby="q-h"><div class="wrap">
+ <h2 class="k" id="q-h">From the reviews</h2>
+ <div class="q__grid">
+  <blockquote><p>What a hidden gem! Just got home from my first time at Rich&#x27;s, and I&#x27;m so pleased with my pixie cut. The prices are fabulous.</p><cite>charlesaudrey a. · Yelp via Yahoo Local · 01/27/26</cite></blockquote>
+  <blockquote><p>Great local old time barbershop. Always professional. Clean. Make an appointment. Usually don&#x27;t do walk-ins.</p><cite>Terence A. · Yelp via Yahoo Local · 03/11/23</cite></blockquote>
+  <blockquote><p>Went in to tidy up my short curly hair. Rich shaped it up and shortened the back. Gave me tips on caring for it. Happy with service!</p><cite>Jennifer Thompson · Birdeye</cite></blockquote>
+  <blockquote><p>Consistently good haircut</p><cite>David Harakal · Birdeye</cite></blockquote>
+ </div>
+ <p class="rate"><b>4.8</b>out of 5 on Google</p>
+</div></section>
+<section class="svc" aria-labelledby="s-h"><div class="wrap">
+ <div><p class="k">Full service</p><h2 class="h" id="s-h">In the chair</h2><p class="src">From the City of Maplewood makers page and reviews. Call to book.</p></div>
+ <ul class="rows"><li>Haircuts</li><li>Color</li><li>Highlights</li><li>Styling</li></ul>
+</div></section>
+<section class="visit" aria-labelledby="v-h"><div class="wrap">
+ <div><p class="k">Hours</p><h2 class="h" id="v-h">Evenings till 7, Tue to Thu</h2><table class="hours" data-hours data-tz="America/Chicago"><caption class="sr-only">Opening hours</caption><tbody><tr data-d="1" class="off"><th scope="row">Monday</th><td>Closed</td></tr><tr data-d="2" data-o="09:00" data-c="19:00"><th scope="row">Tuesday</th><td>9 AM – 7 PM</td></tr><tr data-d="3" data-o="09:00" data-c="19:00"><th scope="row">Wednesday</th><td>9 AM – 7 PM</td></tr><tr data-d="4" data-o="09:00" data-c="19:00"><th scope="row">Thursday</th><td>9 AM – 7 PM</td></tr><tr data-d="5" data-o="09:00" data-c="17:00"><th scope="row">Friday</th><td>9 AM – 5 PM</td></tr><tr data-d="6" data-o="09:00" data-c="16:00"><th scope="row">Saturday</th><td>9 AM – 4 PM</td></tr><tr data-d="0" class="off"><th scope="row">Sunday</th><td>Closed</td></tr></tbody></table><p class="small">Hours from the public Google listing. By appointment; call ahead.</p></div>
+ <div><p class="k">Find the salon</p><p class="addr">7400 Manchester Rd</p><p>Maplewood, MO 63143</p>
+  <div class="ctas" style="margin-top:20px"><a class="btn btn--p" href="https://www.google.com/maps/dir/?api=1&amp;destination=Rich%27s+Hair+Salon%2C+7400+Manchester+Rd%2C+Maplewood%2C+MO+63143" target="_blank" rel="noopener">Get directions<svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></a><a class="btn btn--s" href="https://www.facebook.com/RichsHairShop/" target="_blank" rel="noopener">Facebook<svg class="ico" aria-hidden="true"><use href="#i-ne"/></svg></a></div>
+  <div class="map"><div class="map__fallback"><a href="https://www.google.com/maps/search/?api=1&amp;query=Rich%27s+Hair+Salon%2C+7400+Manchester+Rd%2C+Maplewood%2C+MO+63143" target="_blank" rel="noopener">Open the map in Google Maps</a></div><iframe title="Map showing Rich&#x27;s Hair Salon at 7400 Manchester Rd, Maplewood, MO 63143" src="https://www.google.com/maps?q=Rich%27s+Hair+Salon%2C+7400+Manchester+Rd%2C+Maplewood%2C+MO+63143&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe></div></div>
+</div></section>
+</main>
+<footer><div class="wrap">
+ <p class="fname">Rich&#x2019;s Hair Salon</p>
+ <div class="fgrid"><div><b>Address</b>7400 Manchester Rd<br>Maplewood, MO 63143</div><div><b>Appointments</b><a href="tel:+13146457292">(314) 645-7292</a></div><div><b>Hours</b>Tue–Thu 9 AM–7 PM · Fri 9 AM–5 PM<br>Sat 9 AM–4 PM · Sun–Mon closed</div></div>
+ <p class="legal">Preview mockup prepared for Rich&#x27;s Hair Salon. Not affiliated with or published by the business. Details come from its public Google listing and the City of Maplewood makers page; quotes come from public Yelp and Birdeye reviews. No photos are used. The phone dial is decorative.</p>
+</div></footer>
+<script>
+/* Open-now badge, shop time (America/Chicago). ?now=D-HH:MM (D: 0=Sun) overrides, for screenshots only. */
+(function () {
+  var t = document.querySelector('[data-hours]');
+  if (!t || !window.Intl) return;
+  var tz = t.getAttribute('data-tz') || 'America/Chicago', H = {}, d, m, i;
+  var D = ['Sun','Mon','Tue','Wed','Thu','Fri','Sat'];
+  [].forEach.call(t.querySelectorAll('tr[data-d]'), function (r) { H[r.getAttribute('data-d')] = { o: r.getAttribute('data-o'), c: r.getAttribute('data-c') }; });
+  function mins(s) { var a = s.split(':'); return +a[0] * 60 + +a[1]; }
+  function fmt(s) { var a = s.split(':'), h = +a[0], ap = h >= 12 ? 'PM' : 'AM'; h = h % 12 || 12; return h + (a[1] !== '00' ? ':' + a[1] : '') + ' ' + ap; }
+  var q = location.search.match(/[?&]now=(\d)-(\d\d):(\d\d)/);
+  if (q) { d = +q[1]; m = +q[2] * 60 + +q[3]; }
+  else {
+    var p = {};
+    new Intl.DateTimeFormat('en-US', { timeZone: tz, weekday: 'short', hour: '2-digit', minute: '2-digit', hourCycle: 'h23' })
+      .formatToParts(new Date()).forEach(function (x) { p[x.type] = x.value; });
+    d = D.indexOf(p.weekday); m = (+p.hour % 24) * 60 + +p.minute;
+  }
+  if (d < 0) return;
+  var h = H[d], open = !!(h && h.o && m >= mins(h.o) && m < mins(h.c)), txt = '';
+  [].forEach.call(document.querySelectorAll('[data-hours] tr[data-d="' + d + '"], [data-day="' + d + '"]'), function (r) { r.classList.add('is-today'); });
+  if (open) txt = 'Open now · until ' + fmt(h.c);
+  else for (i = 0; i < 8; i++) {
+    var n = H[(d + i) % 7];
+    if (n && n.o && (i > 0 || m < mins(n.o))) { txt = 'Closed now · opens ' + (i === 0 ? 'today' : i === 1 ? 'tomorrow' : D[(d + i) % 7]) + ' ' + fmt(n.o); break; }
+  }
+  if (!txt) return;
+  document.documentElement.classList.add(open ? 'shop-open' : 'shop-closed');
+  [].forEach.call(document.querySelectorAll('[data-status]'), function (el) { el.textContent = txt; el.classList.add(open ? 'is-open' : 'is-closed'); });
+})();
+</script>
+</body>
+</html>
